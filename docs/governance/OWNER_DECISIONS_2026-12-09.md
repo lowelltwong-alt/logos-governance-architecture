@@ -48,7 +48,8 @@ so Codex, Cursor, Claude and any other agent start from the same facts.
   `claude/project-thread-o0ihp3`). Nine stale, unmerged branches were kept as tags
   `archive/<branch>` (8 in governance, `archive/roster/2026-07` in scripture-graph).
   Delete your branch after its PR merges.
-- **Weekly check-in:** a progress check-in runs every Monday at 8:47 AM US Eastern.
+- **Weekly check-in:** a progress check-in runs every Monday at 8:47 AM US Eastern
+  (reported by a project work session; not recorded in any repository).
 
 ## 2. Theological anthropology (applies to every repo that touches doctrine)
 
@@ -96,14 +97,15 @@ Faithfulness to Scripture is paramount. Owner decisions:
   (T650; book-close checkpoint PRs use research CI). PR #209 (another session) is
   still open and solves the same task-scope problem as #208; it needs reconciling or
   closing, not merging as is.
-- **John transcripts** were recovered on Ama's laptop (owner-reported). By rule raw
+- **John transcripts** were recovered on Ama's laptop (reported by a project work
+  session; cannot be checked from the repository). By rule raw
   transcripts are not committed; do not try to add them.
 
 ## 5. Bible chunking (M8 and M9)
 
 - **Chunk quality is the top priority.**
-- **Lean M8 process from Romans onward** (PR #207, T680; approved by the owner, open
-  at time of writing). Per book: raw-source check, writer, automated checks
+- **Lean M8 process from Romans onward** (PR #207, T680; approved by the owner,
+  merged 2026-12-09 at 17:19 UTC). Lane A (Romans) and Lane B (Hosea) have started. Per book: raw-source check, writer, automated checks
   (`lean_quality_check.py`), one independent full-read review by a different model,
   one fix round and a confirm pass, then the mechanical close (`lean_close_book.py`).
   The rolling quality audit, scholar record, atlas and method proposals are batched
@@ -136,5 +138,5 @@ Faithfulness to Scripture is paramount. Owner decisions:
 1. Which real source to try first for source intake.
 2. Portfolio re-seal.
 3. GitHub settings clicks for solo mode.
-4. Review and merge of governance PR #132 and scripture-graph PR #207.
+4. Review and merge of governance PR #132.
 5. What to do with scripture-graph PR #209.
