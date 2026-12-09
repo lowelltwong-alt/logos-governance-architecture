@@ -667,6 +667,8 @@ work_items:
     claim_mode: additive_write
     claimed_paths:
       - governance/registry/FAMILY_WORK_REGISTRY.yaml
+      - scripts/validate_family_work_registry.py
+      - tests/test_family_work_registry.py
     semantic_tags: [family_work_registry, stale_lease_reconciliation]
     roadmap_refs: [MONTHLY-ARCHITECTURE-ALIGNMENT-REVIEW]
     branch: claude/project-thread-o0ihp3
@@ -684,3 +686,4 @@ work_items:
     completion_evidence:
       - "Owner asked on 2026-12-09 to get everything else fixed; follow-up F-9 of docs/governance/monthly-architecture-alignment-review-2026-12-09.md."
       - "Each closed claim's merging PR was checked on GitHub; P66 had no PR of its own, and its content was confirmed on main through PR #122."
+      - "Owner decision 2026-12-09T16:15:12Z: two claims that list exactly governance/registry/FAMILY_WORK_REGISTRY.yaml no longer count as a path overlap; broader claims still do. Implemented with a regression test."
