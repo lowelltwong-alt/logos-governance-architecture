@@ -151,3 +151,8 @@ moves:
   to_repo: logos-scripture-graph
   to_path: docs/legacy-from-governance/primary-sources/ontology-and-taxonomy.md
   pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+data_files_decision:
+  decided: '2026-12-09'
+  owner_decision: '2026-12-09 owner decision card: Keep in place, labelled legacy (T790)'
+  outcome: data/claims/** and data/graph/** stay in this repo as labelled legacy reference until a target
+    repo opens a data gate; READMEs carry the legacy banner.
