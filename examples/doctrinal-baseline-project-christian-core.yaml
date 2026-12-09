@@ -10,7 +10,8 @@ summary: A layered project baseline. Scripture is the highest authority; the Nic
 baseline_scope: project_specific
 baseline_note: Preserves a bounded project baseline without claiming universal canonical status. It is a frame for labeling assessments, not a ruling on which tradition is right.
 decision_basis:
-  - "Owner decision card 2026-12-09: baseline is layered (Scripture top authority, Nicene Creed shared core, each tradition's view labeled as an overlay); the owner still names one default tradition."
+  - "Owner decision card 2026-12-09: baseline is layered (Scripture top authority, Nicene Creed shared core, each tradition's view labeled as an overlay)."
+  - "Owner decision card 2026-12-09T17:12Z: no default tradition. Assessments rest on Scripture and the Nicene core only; every tradition is shown side by side with none preferred."
   - "Owner decision card 2026-12-09: image of God is a status God gives every human (Gen 9:6; Jas 3:9), lived out in relationship and royal calling, and fulfilled in Christ."
   - "Owner decision card 2026-12-09: two linked roots. Genesis grounds dignity for every human regardless of faith; Christ shows what humans are for and how the image is renewed."
 layers:
@@ -36,14 +37,11 @@ layers:
     label: Tradition overlays
     role: tradition_scoped
     rule: "Every claim that goes beyond layer 2 carries a tradition label. A disputed point is shown with the main views side by side and is not settled by the project."
-    default_overlay:
-      overlay_id: overlay.reformed.westminster_standards
-      status: proposed_pending_owner_confirmation
-      sources:
-        - "Westminster Confession of Faith (1646), especially chapters 4 (creation), 6 (fall and sin) and 9 (free will)"
-        - "Westminster Larger Catechism and Shorter Catechism (1647), especially Shorter Catechism Q10 on the image of God and the Larger Catechism on the sixth and ninth commandments"
-      reason: "The sibling sandbox repository already plans a Westminster-centered study, and the Westminster Standards state anthropology precisely with Scripture proofs, so claims can be checked against a fixed text."
-    other_overlays:
+    default_overlay: null
+    default_overlay_note: "By owner decision no tradition is preferred. Overlays are shown side by side, in no ranked order, and none is used as the standard for an assessment."
+    overlays:
+      - overlay_id: overlay.reformed.westminster_standards
+        sources: ["Westminster Confession of Faith (1646), especially chapters 4 (creation), 6 (fall and sin) and 9 (free will)", "Westminster Larger and Shorter Catechisms (1647), especially Shorter Catechism Q10 and the Larger Catechism on the sixth and ninth commandments"]
       - overlay_id: overlay.catholic.catechism
         sources: ["Catechism of the Catholic Church (1992), paragraphs 355-361 on the human person and 396-409 on the fall"]
       - overlay_id: overlay.eastern_orthodox.patristic
@@ -53,4 +51,4 @@ layers:
       - overlay_id: overlay.broad_evangelical
         sources: ["Lausanne Covenant (1974), especially section 5 on Christian social responsibility and human dignity"]
     verification_note: "Confession and catechism locations above are given from memory by an AI drafter and must be checked against printed editions before any assessment cites them."
-assessment_rule: "Any assessment made under this baseline must name the layer it relies on: scripture, nicene_core, or a named overlay. 'Broad Christian' may be used only for claims that sit in layer 1 or layer 2."
+assessment_rule: "Any assessment made under this baseline must rest on scripture or nicene_core. A named overlay may be cited only to report that tradition's view, never as the standard of judgment. 'Broad Christian' may be used only for claims that sit in layer 1 or layer 2."

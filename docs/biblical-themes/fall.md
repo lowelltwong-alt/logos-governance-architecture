@@ -77,4 +77,4 @@ Scripture speaks of fallen *people* and of *creation* subjected to futility (Rom
 
 ## Where traditions differ
 
-How far the fall reaches is a tradition question: total depravity in the Reformed tradition (the Westminster default overlay: "wholly defiled in all the parts and faculties of soul and body," Confession 6.2), a wounded nature in Catholic teaching, ancestral sin without inherited guilt in Eastern Orthodoxy. This node uses language that fits all three: every person is affected, and no one is outside the need for grace.
+How far the fall reaches is a tradition question: total depravity in the Reformed tradition (the Westminster Confession: "wholly defiled in all the parts and faculties of soul and body," Confession 6.2), a wounded nature in Catholic teaching, ancestral sin without inherited guilt in Eastern Orthodoxy. This node uses language that fits all three: every person is affected, and no one is outside the need for grace.

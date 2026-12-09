@@ -68,7 +68,7 @@ The first buildout for this node should be grounded especially in:
 
 ## Scripture grounding and baseline
 
-Scripture grounding added 2026-12-09 by an AI drafter after the biblical-faithfulness review; proposed and unreviewed until the owner or a qualified reviewer checks it. Assessments of this doctrine are made under `doctrinal_baseline.project_christian_core`, which is layered: Scripture is the highest authority, the Nicene Creed is the shared core, and each tradition's distinctive view is a labeled overlay (Westminster Standards proposed as the default overlay, pending owner confirmation).
+Scripture grounding added 2026-12-09 by an AI drafter after the biblical-faithfulness review; proposed and unreviewed until the owner or a qualified reviewer checks it. Assessments of this doctrine are made under `doctrinal_baseline.project_christian_core`, which is layered: Scripture is the highest authority, the Nicene Creed is the shared core, and each tradition's distinctive view is a labeled overlay. No tradition is the default (owner decision 2026-12-09).
 
 The anthropology has **two linked roots** (owner decision 2026-12-09):
 

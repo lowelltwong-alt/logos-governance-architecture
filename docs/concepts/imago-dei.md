@@ -84,13 +84,13 @@ Genesis grounds dignity for every human being. Christ shows what human beings ar
 
 | Question | View | Held by (simplified) | Main texts appealed to |
 | --- | --- | --- | --- |
-| What is the image? | Capacity: reason, will, moral and spiritual capacities | Much of the Western tradition (Augustine, Aquinas); the Westminster default overlay speaks of knowledge, righteousness and holiness (Shorter Catechism Q10) | Colossians 3:10; Ephesians 4:24 |
+| What is the image? | Capacity: reason, will, moral and spiritual capacities | Much of the Western tradition (Augustine, Aquinas); the Westminster Shorter Catechism speaks of knowledge, righteousness and holiness (Shorter Catechism Q10) | Colossians 3:10; Ephesians 4:24 |
 | | Relational: being addressed by God and made for relationship | Karl Barth and others | Genesis 1:27 ("male and female"); Genesis 2:18 |
 | | Royal or functional: humans as God's representatives who rule under him | Many Old Testament scholars, drawing on ancient Near Eastern royal "image" language | Genesis 1:26-28; Psalm 8:5-6 |
 | | Combined (status first) | Project working account | All of the above |
 | Image and likeness | Two distinct things: image kept, likeness lost and restored toward theosis | Irenaeus; Eastern Orthodox tradition | Genesis 1:26 |
 | | One idea expressed in Hebrew parallelism | Most Reformers; most modern commentators | Genesis 1:26-27; 5:1-3 (the words swap places) |
-| Effect of the fall | Image kept in a broad sense, corrupted in a narrow sense | Reformed (e.g. Bavinck), within the Westminster default overlay | Genesis 9:6; Colossians 3:10 |
+| Effect of the fall | Image kept in a broad sense, corrupted in a narrow sense | Reformed (e.g. Bavinck), in the Westminster tradition | Genesis 9:6; Colossians 3:10 |
 | | Nature wounded but not destroyed | Catholic | Genesis 9:6; James 3:9 |
 | | Image in its proper sense lost and restored in Christ | Lutheran | Ephesians 4:24 |
 | | Image darkened, not erased | Eastern Orthodox | Genesis 9:6 |

@@ -64,7 +64,7 @@ Faithful Christians who accept the teaching above could weigh these differently.
 
 ## Where Christian traditions differ
 
-- **Is every deception wrong?** A strict view holds that every lie is sin (Augustine, *On Lying*; Aquinas; the Westminster default overlay reads the ninth commandment broadly as "preserving and promoting of truth," Larger Catechism Q144). Others hold that some deceptions to protect innocent life are permitted or even praised, citing the Hebrew midwives (Exodus 1:15-21), Rahab (Joshua 2; Hebrews 11:31; James 2:25), and Dietrich Bonhoeffer's essay "What Is Meant by 'Telling the Truth'?". Interpreters also differ on whether Scripture praises the midwives' and Rahab's deception or their faith despite it.
+- **Is every deception wrong?** A strict view holds that every lie is sin (Augustine, *On Lying*; Aquinas; the Westminster Larger Catechism reads the ninth commandment broadly as "preserving and promoting of truth," Larger Catechism Q144). Others hold that some deceptions to protect innocent life are permitted or even praised, citing the Hebrew midwives (Exodus 1:15-21), Rahab (Joshua 2; Hebrews 11:31; James 2:25), and Dietrich Bonhoeffer's essay "What Is Meant by 'Telling the Truth'?". Interpreters also differ on whether Scripture praises the midwives' and Rahab's deception or their faith despite it.
 - **What this means for AI.** These disputed cases concern protecting life from murderous authority. Commercial or institutional impersonation by AI does not resemble them, so both views give strong reason for concern. The project therefore treats undisclosed impersonation as a serious concern under either view, but it does not claim Scripture forbids every non-disclosure in every case.
 
 ## Related AI issues

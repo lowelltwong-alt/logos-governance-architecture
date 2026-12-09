@@ -71,7 +71,7 @@ Faithful Christians who accept the teaching above could weigh these differently 
 ## Where Christian traditions differ
 
 - **Dominion.** Most traditions read dominion as servant rule (Genesis 2:15 alongside 1:28). Some older readings stressed mastery over nature; modern critics (e.g. Lynn White, 1967) blamed Christianity for ecological harm, and many Christian scholars answer that this misreads Genesis 1 apart from Genesis 2. The project follows the servant-rule reading, which the text of Genesis 2:15 directly supports.
-- **Vocation.** Reformation traditions (Luther, Calvin, the Westminster default overlay) stress that ordinary work is a calling from God. Catholic social teaching makes a similar point (e.g. *Laborem Exercens*, 1981). These are compatible emphases, labeled by tradition.
+- **Vocation.** Reformation traditions (Luther, Calvin, the Westminster Standards) stress that ordinary work is a calling from God. Catholic social teaching makes a similar point (e.g. *Laborem Exercens*, 1981). These are compatible emphases, labeled by tradition.
 
 ## Related AI issues
 - AI hiring and performance scoring
