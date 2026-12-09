@@ -20,6 +20,12 @@ STATUSES = {
     "proposed", "ready", "active", "blocked", "awaiting_review", "merged",
     "superseded", "abandoned", "archived",
 }
+# Every new claim must edit the registry itself, so two claims that both list
+# exactly this file are not a write conflict: each appends its own entry, and
+# git surfaces any real collision as a merge conflict. Owner decision
+# 2026-12-09 (solo-maintainer fast path). A broader claim such as
+# governance/registry/** still overlaps it.
+REGISTRY_BOOKKEEPING_PATH = "governance/registry/FAMILY_WORK_REGISTRY.yaml"
 ACTIVE_STATUSES = {"proposed", "ready", "active", "blocked", "awaiting_review"}
 BOARD_BY_STATUS = {
     "proposed": "backlog", "ready": "ready", "active": "in_progress",
@@ -265,7 +271,7 @@ def validate_registry(data: dict[str, Any], *, as_of: datetime | None = None) ->
                 failures.append(f"{left['work_id']} and {right['work_id']} share active roadmap target(s) {sorted(shared_roadmap)} without an owner resolution")
             overlaps = [
                 f"{a} <-> {b}" for a in left["claimed_paths"] for b in right["claimed_paths"]
-                if paths_overlap(a, b)
+                if paths_overlap(a, b) and not (a == b == REGISTRY_BOOKKEEPING_PATH)
             ]
             if overlaps and "exclusive_write" in {left["claim_mode"], right["claim_mode"]}:
                 failures.append(f"{left['work_id']} and {right['work_id']} have unresolved exclusive path overlap: {overlaps[0]}")
