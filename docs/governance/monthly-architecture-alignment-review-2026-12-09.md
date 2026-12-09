@@ -21,7 +21,7 @@ Previous review: `docs/governance/monthly-architecture-alignment-review-2026-05-
 
 Review window: 2026-05-01 (main `9edc4d2`) to 2026-12-09 (main `83fb2d0`). `main` has not changed since PR #122 merged on 2026-08-28, so September through December add no new governed artifacts; those four months are covered by this one record rather than by separate empty reviews.
 
-Scope: review record plus a regenerated retrieval-neighborhood timestamp refresh. No doctrine, concept, claim, graph, source, schema, validator, workflow, or runtime content changes.
+Scope: review record, a regenerated retrieval-neighborhood timestamp refresh, and the owner-approved switch of the everyday V3 doctrine check to `prefinal` mode (D-2026-12-09-E). No doctrine, concept, claim, graph, source, schema, workflow, or runtime content changes.
 
 ## 1. What changed in the window
 
@@ -76,7 +76,7 @@ Gap: PR checks triggered by bot pushes (such as the scheduled refresh branch beh
 - D-2026-12-09-B: A1, A3, and A4 hold for the window, based on the 30 passing validators.
 - D-2026-12-09-C: A2 doctrine separation holds, including the new doctrine genealogy surfaces.
 - D-2026-12-09-D: Land the retrieval refresh through this branch; #125 is superseded.
-- D-2026-12-09-E: Record the `doctrine_marathon_v3` final-mode failure as a declared readiness gate, not drift. Whether the default suite should keep running it in final mode is an owner decision (F-10).
+- D-2026-12-09-E: Record the `doctrine_marathon_v3` final-mode failure as a declared readiness gate, not drift. Owner decision (2026-12-09): the default suite runs V3 in `prefinal` mode so everyday checks stay meaningful. The `final` release gate is unchanged: `portfolio_front_door` still replays V3 in final mode and requires the exact declared blocker, and release still needs the final-mode replay in the V3 receipt. Implemented in `scripts/validation_contracts.py` and its two registration tests.
 
 ## 10. Follow-up recommendations
 
@@ -86,10 +86,11 @@ New:
 
 - F-8: Stop the monthly retrieval refresh from silently failing. Either allow Actions to open PRs for this one workflow, or drop the PR step and let the review cadence run the refresh. Related: a 30-day freshness threshold on timestamp-only output makes a churn PR every month; consider counting freshness from the last content change.
 - F-9: Reconcile the seven stale family-registry leases (close the ones whose PRs merged), so new claims stop needing a fresh overlap resolution against them.
-- F-10: Decide whether the default suite runs Doctrine Marathon V3 in `prefinal` mode, keeping the `final` release gate as a separate check that runs only when V3 is proposed for release.
+- F-10: Done in this PR (D-2026-12-09-E).
+- F-13: `governance/registry/FAMILY_WORK_REGISTRY.yaml` and `scripts/validation_contracts.py` are protected paths of the trust-layer portfolio receipt, so any new work claim (which the registry rules require) makes the local `portfolio_front_door` validator report post-merge drift until the receipt is resealed. CI does not run that validator, so PRs are not blocked, but the local suite will show it. Either drop the registry from the receipt's protected paths or reseal the receipt on a cadence.
 - F-11: Close or re-scope issue #113 (Engineering Practice Watch, open since 2026-08-10); its weekly runs succeed but the due-source research it asks for has not been done.
 - F-12: Have the monthly review workflow skip creating a new issue while an earlier month's review is still open, so a missed month does not stack up.
 
 ## 11. Routing impact
 
-None. No router, route table, schema, validator, workflow, or claim/graph change.
+None. No router, route table, schema, workflow, or claim/graph change. The only validation change is the V3 suite mode in D-2026-12-09-E.

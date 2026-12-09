@@ -17,6 +17,12 @@ enforcement:
   stale_claim_routes_to_owner_not_auto_close: true
   github_project_is_projection_not_authority: true
 overlap_resolutions:
+  - resolution_id: OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001
+    owner_decision_ref: owner_decision_card_2026-12-09T16:04:12Z_yes_clear_governance_backlog_pr_129
+    affected_work_ids: [WORK-GOV-W2-7-LLOS-V1, WORK-GOV-CLOSE-MAIN-HOTFIX-CLAIM-001, WORK-GOV-LOGOS-CONVERGENCE-PUBLIC-PROJECTION-001, WORK-GOV-LOGOS-STEWARDSHIP-BUILDOUT-001, WORK-GOV-P66-PORTFOLIO-CLARITY-001, WORK-GOV-CITATION-RESIDUE-REPAIR-001, WORK-GOV-REPO-RESIDUE-REMOTE-REPAIR-001, WORK-GOV-ALIGNMENT-REVIEW-CATCHUP-2026-12]
+    decision: allow_parallel_with_recorded_boundaries
+    decided_at: "2026-12-09T16:04:12Z"
+    rationale: "The owner approved clearing the governance review backlog through PR #129. The catch-up review lane appends only its own claim and this resolution to the shared family registry, changes no other claim's content, status, lease, authority, or history, and otherwise writes one new review record and generated retrieval timestamps. The seven stale leases remain routed to the owner for reconciliation (review F-9)."
   - resolution_id: OVERLAP-T468-T469-ISOLATION-001
     owner_decision_ref: owner_request_2026-07-10_commit_t469_without_losing_parallel_work
     affected_work_ids: [WORK-SCR-T468-W2-2, WORK-SCR-T469]
@@ -275,7 +281,7 @@ work_items:
     authority_ceiling: non_authorizing_engineering_research_and_recommendation
     dependencies: [WORK-GOV-FAMILY-COORD-001]
     related_work_ids: []
-    overlap_resolution_ids: []
+    overlap_resolution_ids: [OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence:
       - "Local full pytest passed: 70 tests"
       - "Local governed validation suite passed: 26 validators"
@@ -316,7 +322,7 @@ work_items:
     authority_ceiling: non_output_changing_learning_loop_governance
     dependencies: [WORK-GOV-FAMILY-COORD-001]
     related_work_ids: [WORK-SCR-T468-W2-2]
-    overlap_resolution_ids: [OVERLAP-W27-HD4G1B-DEPMAP-001, OVERLAP-W27-CONV-PUBLIC-PROJECTION-001, OVERLAP-W27-CITATION-RESIDUE-REPAIR-001, OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-BUILDOUT-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001]
+    overlap_resolution_ids: [OVERLAP-W27-HD4G1B-DEPMAP-001, OVERLAP-W27-CONV-PUBLIC-PROJECTION-001, OVERLAP-W27-CITATION-RESIDUE-REPAIR-001, OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-BUILDOUT-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence:
       - "Governed validation suite passed: 27 validators"
       - "Full pytest passed: 80 tests"
@@ -380,7 +386,7 @@ work_items:
     authority_ceiling: non_authorizing_registry_bookkeeping_only
     dependencies: [WORK-GOV-FAMILY-COORD-001]
     related_work_ids: [WORK-GOV-MAIN-EXPOSURE-HOTFIX-001]
-    overlap_resolution_ids: [OVERLAP-W27-HD4G1B-DEPMAP-001, OVERLAP-W27-CONV-PUBLIC-PROJECTION-001, OVERLAP-W27-CITATION-RESIDUE-REPAIR-001, OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-BUILDOUT-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001]
+    overlap_resolution_ids: [OVERLAP-W27-HD4G1B-DEPMAP-001, OVERLAP-W27-CONV-PUBLIC-PROJECTION-001, OVERLAP-W27-CITATION-RESIDUE-REPAIR-001, OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-BUILDOUT-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence: []
   - work_id: WORK-GOV-LOGOS-CONVERGENCE-PUBLIC-PROJECTION-001
     repo: logos-governance-architecture
@@ -408,7 +414,7 @@ work_items:
     authority_ceiling: non_authorizing_local_public_release_candidate_only
     dependencies: [WORK-GOV-FAMILY-COORD-001]
     related_work_ids: []
-    overlap_resolution_ids: [OVERLAP-W27-CONV-PUBLIC-PROJECTION-001, OVERLAP-W27-CITATION-RESIDUE-REPAIR-001, OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-BUILDOUT-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001]
+    overlap_resolution_ids: [OVERLAP-W27-CONV-PUBLIC-PROJECTION-001, OVERLAP-W27-CITATION-RESIDUE-REPAIR-001, OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-BUILDOUT-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence:
       - "Live public main and the local parent remained pinned to the authorized revision throughout preparation."
       - "Family-registry validation passed and the protected-hold preflight passed with exactly seven suppressions."
@@ -466,7 +472,7 @@ work_items:
     authority_ceiling: public_specification_and_transparency_release_only_no_runtime_launch_research_execution_source_ingestion_substantive_doctrine_normative_decision_or_theological_authority_release_only_through_governed_pr_ci_independent_unchanged_head_gate_and_normal_merge
     dependencies: [WORK-GOV-FAMILY-COORD-001]
     related_work_ids: [WORK-GOV-LOGOS-CONVERGENCE-PUBLIC-PROJECTION-001]
-    overlap_resolution_ids: [OVERLAP-W27-STEWARD-BUILDOUT-001, OVERLAP-W27-STEWARD-CITATION-001, OVERLAP-W27-STEWARD-REPO-RESIDUE-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-W27-DOCTRINE-MARATHON-P66-001]
+    overlap_resolution_ids: [OVERLAP-W27-STEWARD-BUILDOUT-001, OVERLAP-W27-STEWARD-CITATION-001, OVERLAP-W27-STEWARD-REPO-RESIDUE-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-W27-DOCTRINE-MARATHON-P66-001, OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence:
       - "Lowell authorized the additive Doctrine Marathon V3 design and public transparency continuation: preserve one canonical non-degrading launch prompt and durable goal; require deterministic pre/mid/post agent and ExpertPack completeness audits, event-driven dependency and epistemic firewalls, Sol-tier frontier adversarial review where proportionate, weekly fresh-context resets, ranked bidirectional expert-review dependencies, terminal next prompts, public-safe agent/graph/harness evidence, and a governed GitHub release. This grants no runtime launch, source ingestion, research execution, substantive doctrine change, autonomous orthodoxy or heresy ruling, theological authority, force operation, bypass, cleanup, reset, rebase, or deletion."
       - "The continuation uses the registered isolated Doctrine Marathon V3 worktree on branch codex/doctrine-marathon-control-plane at exact fetched origin/main f320d8430c10f82d4fdd80567c4d533fa90c25d5; the divergent canonical checkout, frozen V2 payload, retained integrated lane, paused P66 clarity candidate, active M8 lane, and every unrelated worktree remain untouched."
@@ -510,7 +516,7 @@ work_items:
     authority_ceiling: local_public_documentation_and_regression_tests_only_no_source_ingestion_translation_commit_push_pr_merge_or_publication
     dependencies: [WORK-GOV-FAMILY-COORD-001, WORK-GOV-LOGOS-STEWARDSHIP-BUILDOUT-001]
     related_work_ids: [WORK-GOV-LOGOS-STEWARDSHIP-BUILDOUT-001]
-    overlap_resolution_ids: [OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-W27-DOCTRINE-MARATHON-P66-001]
+    overlap_resolution_ids: [OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-W27-DOCTRINE-MARATHON-P66-001, OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence:
       - "Direct owner request requires the AI landing page and PORTFOLIO.md to explain and link the P66 evidence chain, systems, image, and checker-of-checkers."
       - "The new worktree starts clean from exact live origin/main f320d8430c10f82d4fdd80567c4d533fa90c25d5; the integrated stewardship lane, M8, and canonical dirty checkout remain untouched."
@@ -558,7 +564,7 @@ work_items:
     authority_ceiling: non_authorizing_public_hygiene_validation_and_source_ref_cleanup
     dependencies: [WORK-GOV-FAMILY-COORD-001]
     related_work_ids: [WORK-GOV-MAIN-EXPOSURE-HOTFIX-001, WORK-GOV-W2-7-LLOS-V1]
-    overlap_resolution_ids: [OVERLAP-W27-CITATION-RESIDUE-REPAIR-001, OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-CITATION-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001]
+    overlap_resolution_ids: [OVERLAP-W27-CITATION-RESIDUE-REPAIR-001, OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-CITATION-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence:
       - "Owner-authorized one-time protected-hold-aware preflight at checkpoint 08eab8e3 passed without modifying any held worktree; eight exact clean non-writing holds qualified, seven were actual overlaps, and the eighth had no ahead commit or overlapping path."
       - "Removed sixteen non-resolvable locator tokens from nine public files and all private-use citation wrappers from the two canon documents; seven example provenance.source_refs arrays are now empty rather than fabricated."
@@ -599,7 +605,7 @@ work_items:
     authority_ceiling: non_authorizing_public_hygiene_remote_ref_remediation_and_validation
     dependencies: [WORK-GOV-FAMILY-COORD-001, WORK-GOV-CITATION-RESIDUE-REPAIR-001]
     related_work_ids: [WORK-GOV-W2-7-LLOS-V1, WORK-GOV-MAIN-EXPOSURE-HOTFIX-001, WORK-GOV-CLOSE-MAIN-HOTFIX-CLAIM-001, WORK-GOV-LOGOS-CONVERGENCE-PUBLIC-PROJECTION-001]
-    overlap_resolution_ids: [OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-REPO-RESIDUE-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001]
+    overlap_resolution_ids: [OVERLAP-W27-REPO-RESIDUE-REMOTE-REPAIR-001, OVERLAP-W27-STEWARD-REPO-RESIDUE-001, OVERLAP-W27-P66-PORTFOLIO-CLARITY-001, OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence:
       - "The fresh owner-authorized one-time protected-hold-aware preflight passed from exact clean checkpoint 08eab8e3edf44ab22175e3e47b1828153a84d716 with eight exact clean non-writing suppressions, unchanged claim/lifecycle inputs, and no protected-hold mutation."
       - "After exact live ancestry and merged-PR checks, only codex/logos-convergence-public-projection and fable/main-exposure-hotfix were deleted remotely; both had zero unique commits and remain preserved through main and retained local refs."
@@ -621,6 +627,9 @@ work_items:
       - governance/registry/FAMILY_WORK_REGISTRY.yaml
       - docs/governance/monthly-architecture-alignment-review-2026-12-09.md
       - data/retrieval/
+      - scripts/validation_contracts.py
+      - tests/test_validation_contracts.py
+      - tests/test_portfolio_front_door.py
     semantic_tags: [governance_review, alignment_review, retrieval_freshness, human_gate]
     roadmap_refs: [MONTHLY-ARCHITECTURE-ALIGNMENT-REVIEW]
     branch: claude/project-thread-o0ihp3
@@ -634,7 +643,9 @@ work_items:
     authority_ceiling: non_authorizing_review_record_and_generated_timestamp_refresh_only
     dependencies: [WORK-GOV-FAMILY-COORD-001]
     related_work_ids: []
-    overlap_resolution_ids: []
+    overlap_resolution_ids: [OVERLAP-ALIGNMENT-REVIEW-CATCHUP-2026-12-REGISTRY-001]
     completion_evidence:
       - "Owner request in the Logos Scripture Graph project thread on 2026-12-09 to clear the governance review backlog and move fast while the repository has a single maintainer."
+      - "Owner approved the cleanup on 2026-12-09T16:04:12Z: merge PR #129, close review issues #50, #69, #112, #123, #124, #127, #128, and close PR #125 as superseded."
+      - "Owner decision 2026-12-09T16:04:17Z: everyday validation runs Doctrine Marathon V3 in prefinal mode; the final-mode release gate remains enforced by portfolio_front_door and the V3 receipt."
       - "Retrieval neighborhoods regenerated with scripts/generate_retrieval_neighborhoods.py from main 83fb2d0; only generated_at changed in the 20 bundle files; validate_retrieval_neighborhoods.py passed."

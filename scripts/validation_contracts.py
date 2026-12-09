@@ -389,12 +389,15 @@ def default_validation_commands(python_executable: str | None = None) -> list[di
             "command": [python, "scripts/validate_biblical_evidence_demo.py"],
         },
         {
+            # Owner decision 2026-12-09 (review D-2026-12-09-E): the everyday suite
+            # runs V3 in prefinal mode. The final-mode release gate is still
+            # replayed and its declared blocker checked by portfolio_front_door.
             "name": "doctrine_marathon_v3",
             "command": [
                 python,
                 "docs/roadmap/logos-stewardship-architecture-buildout/revisions/doctrine-marathon-v3/checks/validate_doctrine_marathon.py",
                 "--mode",
-                "final",
+                "prefinal",
             ],
         },
         {

@@ -28,7 +28,7 @@ def test_doctrine_marathon_v3_validator_is_registered_once() -> None:
                 "python",
                 "docs/roadmap/logos-stewardship-architecture-buildout/revisions/doctrine-marathon-v3/checks/validate_doctrine_marathon.py",
                 "--mode",
-                "final",
+                "prefinal",
             ],
         }
     ]
