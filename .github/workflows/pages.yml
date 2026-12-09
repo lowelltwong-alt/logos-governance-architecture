@@ -42,6 +42,16 @@ jobs:
 
           touch _site/.nojekyll
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build landing page from governed claim records
+        run: |
+          python -m pip install PyYAML
+          python scripts/build_pages_site.py --out _site
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -5,6 +5,7 @@ A Logos-grounded theological source architecture for AI-era governance, making a
 ## Navigation
 
 - **New human readers:** start with this README.
+- **Live demo:** the [project landing page](https://lowelltwong-alt.github.io/logos-governance-architecture/) traces each AI governance rule back through its claims to the Scripture text. It is generated from `data/claims` by [`scripts/build_pages_site.py`](scripts/build_pages_site.py).
 - **Recruiters and portfolio reviewers:** start with [`PORTFOLIO.md`](PORTFOLIO.md), then use its evidence manifest and AI interrogation prompt.
 - **AI agents and coding assistants:** start with [`AI_WORK_START_HERE.md`](AI_WORK_START_HERE.md).
 - **Repo map and document index:** see [`AI_TABLE_OF_CONTENTS.md`](AI_TABLE_OF_CONTENTS.md).
