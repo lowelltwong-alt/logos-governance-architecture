@@ -30,8 +30,12 @@ review_status: unreviewed
 review_cycle: quarterly
 ---
 
-# Ancient Versions
+# Ancient Versions (moved)
 
-This folder is for major ancient versions such as the Septuagint, Vulgate, Peshitta, Targums, and related witnesses.
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/translations/ancient-versions/README.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/translations/ancient-versions/README.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-These should be handled as historically important translation witnesses with known strengths and limits, not simply as interchangeable replacements for the original-language text.
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

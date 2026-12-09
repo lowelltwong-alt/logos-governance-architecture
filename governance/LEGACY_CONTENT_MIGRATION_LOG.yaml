@@ -1,0 +1,153 @@
+object_type: legacy_content_migration_log
+trust_zone: canonical
+lifecycle_status: active
+provenance_note: Created 2026-12-09 (T790) when the owner chose to move legacy content to its inventoried
+  homes in small PRs.
+reason_for_inclusion: Record each completed legacy move, its target path and PR, alongside the inventory-only
+  ownership inventory, so links and history stay auditable.
+schema_version: legacy_content_migration_log.v1
+owner_decision: '2026-12-09 owner decision card: Yes, in small PRs (T790)'
+inventory_ref: governance/LEGACY_CONTENT_OWNERSHIP_INVENTORY.yaml
+redirect_policy: Each moved file is replaced by a short redirect stub at its old path; nothing is deleted.
+deviations:
+- path: docs/primary-sources/**
+  inventory_entry: LCOI-007
+  inventory_target: logos-boundary-literature
+  actual_target: logos-scripture-graph
+  reason: The repo registry assigns manuscript witness and source-language evidence to logos-scripture-graph
+    (owns_future_after_review); the primary-sources notes describe that corpus.
+not_moved_yet:
+- entries:
+  - LCOI-001
+  - LCOI-003
+  paths:
+  - data/claims/**
+  - data/graph/concepts/**
+  - data/graph/doctrines/**
+  - data/graph/entities/**
+  - data/graph/topics/**
+  reason: This repo's retrieval-neighborhood generator, claim validators and completeness checks read
+    these files, and logos-doctrine-genealogy currently forbids doctrine records and graph truth. Moving
+    them needs an owner decision on retiring those pipelines or opening a doctrine data gate.
+- entries:
+  - LCOI-002
+  paths:
+  - data/graph/passages/**
+  - data/graph/verses/**
+  - data/graph/translations/**
+  - data/graph/relationships/xref.verse.*__verse.*.json
+  reason: Same pipelines read them, and scripture-graph canonical data comes only from its pipelines;
+    the ESV translation sample also needs a licence check before it lands in a Scripture data repo.
+moves:
+- from: docs/noncanonical/README.md
+  to_repo: logos-boundary-literature
+  to_path: docs/legacy-from-governance/noncanonical/README.md
+  pr: https://github.com/lowelltwong-alt/logos-boundary-literature/pull/21
+- from: docs/noncanonical/pseudepigrapha/1-enoch.md
+  to_repo: logos-boundary-literature
+  to_path: docs/legacy-from-governance/noncanonical/pseudepigrapha/1-enoch.md
+  pr: https://github.com/lowelltwong-alt/logos-boundary-literature/pull/21
+- from: docs/noncanonical/pseudepigrapha/README.md
+  to_repo: logos-boundary-literature
+  to_path: docs/legacy-from-governance/noncanonical/pseudepigrapha/README.md
+  pr: https://github.com/lowelltwong-alt/logos-boundary-literature/pull/21
+- from: docs/noncanonical/forgeries-and-heretical/README.md
+  to_repo: logos-boundary-literature
+  to_path: docs/legacy-from-governance/noncanonical/forgeries-and-heretical/README.md
+  pr: https://github.com/lowelltwong-alt/logos-boundary-literature/pull/21
+- from: docs/noncanonical/deuterocanonical/README.md
+  to_repo: logos-boundary-literature
+  to_path: docs/legacy-from-governance/noncanonical/deuterocanonical/README.md
+  pr: https://github.com/lowelltwong-alt/logos-boundary-literature/pull/21
+- from: docs/canon/augustine/README.md
+  to_repo: logos-boundary-literature
+  to_path: docs/legacy-from-governance/augustine/README.md
+  pr: https://github.com/lowelltwong-alt/logos-boundary-literature/pull/21
+- from: docs/scripture/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/scripture/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/scripture/genesis/1.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/scripture/genesis/1.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/scripture/genesis/11.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/scripture/genesis/11.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/scripture/genesis/3.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/scripture/genesis/3.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/scripture/genesis/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/scripture/genesis/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/scripture/genesis/genesis-1-26-28.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/scripture/genesis/genesis-1-26-28.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/scripture/genesis/genesis-3-1-19.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/scripture/genesis/genesis-3-1-19.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/original-languages/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/original-languages/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/original-languages/hebrew/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/original-languages/hebrew/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/original-languages/hebrew/demut.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/original-languages/hebrew/demut.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/original-languages/hebrew/radah.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/original-languages/hebrew/radah.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/original-languages/hebrew/tselem.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/original-languages/hebrew/tselem.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/manuscripts/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/manuscripts/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/manuscripts/lxx.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/manuscripts/lxx.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/manuscripts/mt.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/manuscripts/mt.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/translations/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/translations/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/translations/mainstream-modern/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/translations/mainstream-modern/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/translations/mainstream-modern/esv.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/translations/mainstream-modern/esv.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/translations/sectarian-and-disputed/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/translations/sectarian-and-disputed/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/translations/ancient-versions/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/translations/ancient-versions/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/primary-sources/README.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/primary-sources/README.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219
+- from: docs/primary-sources/ontology-and-taxonomy.md
+  to_repo: logos-scripture-graph
+  to_path: docs/legacy-from-governance/primary-sources/ontology-and-taxonomy.md
+  pr: https://github.com/lowelltwong-alt/logos-scripture-graph/pull/219

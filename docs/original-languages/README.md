@@ -53,53 +53,12 @@ review_status: unreviewed
 review_cycle: quarterly
 ---
 
-# Original Languages Layer
+# Original Languages Layer (moved)
 
-This folder is the entry point for original-language terms and lexical notes in Hebrew, Aramaic, and Greek.
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/original-languages/README.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/original-languages/README.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-## Why this layer exists
-
-The project should be able to document not only what a passage says in translation, but also:
-- what word or phrase appears in the original language
-- what semantic range that term carries
-- where no one English gloss is sufficient
-- how different modern languages may render the term differently
-- how lexical nuances affect doctrine, interpretation, and application
-
-## Source-language graph caution
-
-The long-range Scripture graph should eventually be rooted in manuscript and
-source-language evidence, including Hebrew, Aramaic, and Koine Greek where
-applicable.
-
-That future work requires more than fluent-looking AI language analysis. Lemma,
-morphology, syntax, variant, and lexical claims need source provenance,
-confidence, review status, and expert review before they can become governed
-graph structure.
-
-AI-assisted parses or alignments should stay staged or candidate until reviewed.
-
-## Recommended future substructure
-
-- `hebrew/`
-- planned Aramaic folder as that language branch is built out
-- planned Greek folder as that language branch is built out
-
-## Relation to the rest of the project
-
-This layer connects directly to:
-- scripture text nodes
-- translation witness nodes
-- interpretation nodes
-- doctrine nodes
-- concept nodes
-
-## First recommended lexical buildout
-
-The strongest early terms for this repository include:
-- `tselem`
-- `demut`
-- `radah`
-- `kabash`
-- `logos`
-- other anthropology, stewardship, authority, and wisdom terms as needed
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

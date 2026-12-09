@@ -58,34 +58,12 @@ relevance_to_repo:
   - major base witness for Old Testament text work and translation comparison
 ---
 
-# Masoretic Text (MT)
+# Masoretic Text (MT) (moved)
 
-## Why this witness matters
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/manuscripts/mt.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/manuscripts/mt.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-The Masoretic Text is one of the central textual witnesses for the Hebrew Bible and therefore one of the foundational manuscript-level nodes for the repository.
-
-For this project, it matters because many modern Old Testament translations stand in close relation to the Masoretic tradition, and because text-level doctrinal or lexical work often assumes a Masoretic base even when that assumption is left unstated.
-
-## Why it belongs in the manuscript layer
-
-The MT should not be confused with:
-- the original autograph
-- every earlier Hebrew witness
-- the only relevant textual tradition
-
-It is a major textual tradition and witness, not a magical bypass around textual criticism.
-
-## Repository significance
-
-The MT is especially important for:
-- Genesis 1 and 3 lexical work
-- Hebrew term studies
-- comparison with Septuagint and Dead Sea Scrolls witnesses where relevant
-- identifying where translations depend on a Masoretic base
-
-## Interpretive caution
-
-The repository should treat the MT as a primary and highly important witness, while still allowing comparison with:
-- Septuagint traditions
-- Dead Sea Scrolls evidence
-- later text-critical notes where variants matter
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

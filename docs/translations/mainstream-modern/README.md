@@ -30,8 +30,12 @@ review_status: unreviewed
 review_cycle: quarterly
 ---
 
-# Mainstream Modern Translations
+# Mainstream Modern Translations (moved)
 
-This folder is for broadly used modern translations with transparent editorial history and mainstream textual bases.
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/translations/mainstream-modern/README.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/translations/mainstream-modern/README.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-These may still differ in philosophy, register, and confessional tone, but they are typically the strongest primary comparison pool for doctrinal and theological work in the repository.
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

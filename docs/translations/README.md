@@ -54,39 +54,12 @@ review_status: unreviewed
 review_cycle: quarterly
 ---
 
-# Translations Layer
+# Translations Layer (moved)
 
-This folder is the entry point for Bible translations, ancient versions, and translation-level comparison in the repository.
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/translations/README.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/translations/README.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-## Why this layer exists
-
-The project needs to know not only what verse is cited, but also:
-- what translation is being used
-- what textual base stands behind it
-- what translation philosophy shaped it
-- whether it is broadly trustworthy, limited, sectarian, or disputed
-
-This layer exists to prevent translation-level confusion from silently shaping doctrine.
-
-## Core rule
-
-No translation should be treated as a primary doctrinal witness by default without at least minimal classification metadata.
-
-See:
-- `docs/governance/translation-trust-and-sectarian-classification.md`
-- `docs/governance/textual-traditions-translation-and-noncanonical-sources.md`
-
-## Recommended substructure
-
-- `ancient-versions/`
-- `mainstream-modern/`
-- `sectarian-and-disputed/`
-
-## Interpretation rule
-
-This layer should help the repository distinguish between:
-- responsible translation differences
-- confessional tone and register
-- textual-base limitations
-- sectarian or doctrinally tendentious renderings
-- disputed or misleading provenance claims
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.
