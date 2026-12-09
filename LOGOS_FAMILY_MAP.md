@@ -17,7 +17,23 @@ This is the short repo-selection map for the Logos project family. It summarizes
 | `logos-boundary-literature` | Boundary, reception, patristic, commentary, theologian-writing, and source-metadata support plane. | [logos-boundary-literature AI front door](https://github.com/lowelltwong-alt/logos-boundary-literature/blob/main/AI_FRONT_DOOR.md) | Equal or outrank Scripture, become the doctrine plane, or import texts without source-governance controls. |
 | `logos-doctrine-genealogy` | Active scaffold for doctrine-lineage, theologian, tradition, and profile-comparison work after D7 and Issue #83 gates were satisfied. | [logos-doctrine-genealogy AI front door](https://github.com/lowelltwong-alt/logos-doctrine-genealogy/blob/main/AI_FRONT_DOOR.md) | Add doctrine-lineage records, import sources, rewrite Scripture, own commentary corpora, mint verbs or entity IDs, or collapse contested doctrine without later authorization. |
 | `logos-chunking-harness` | Planned execution/evaluation plane for future cross-corpus chunking harnesses after readiness is met. | Planned; use [`governance/ADDING_NEW_LOGOS_REPOS.md`](governance/ADDING_NEW_LOGOS_REPOS.md) before creation. | Exist yet, supply semantic authority, or generalize chunking behavior without reviewed gates. |
+| `airca-fractal-decision-architecture` | Sibling decision framework: AIRCA (AI-era RACI) and LAIRCA, its Christian expression with Logos as an example Ultimate Frame. Consumes Logos outputs. | [AIRCA README](https://github.com/lowelltwong-alt/airca-fractal-decision-architecture/blob/main/README.md) | Govern or mutate Logos repos, or supply Scripture or doctrine authority. |
 | `noesis-atlas` | External advisory comparison context only. | [Noesis boundary policy](docs/governance/noesis-boundary.md) | Govern, gate, promote, demote, derive, or modify any Logos repo. |
+
+Doctrine-genealogy also holds provisional silver-sandbox studies in its studies folder. The
+Westminster study of Scripture and interpretation moved there on 2026-12-09 from
+`logos-theology-anthropology-sandbox`, which is folded in and archived (owner decision,
+T790). Retired and archived repos are listed under `retired_repos` in
+[`governance/LOGOS_REPO_REGISTRY.yaml`](governance/LOGOS_REPO_REGISTRY.yaml).
+
+## Local workspace
+
+Local is where work starts; GitHub `main` is the shared copy of committed files. Keep one
+checkout of each repo above in one workspace folder outside OneDrive, and keep
+local-only data (raw transcripts, non-regenerable run outputs, private captures) in the
+backed-up local vault with a committed manifest. See
+[`docs/governance/local-workspace.md`](docs/governance/local-workspace.md) and
+[`governance/LOGOS_WORKSPACE.yaml`](governance/LOGOS_WORKSPACE.yaml).
 
 Read next:
 

@@ -1,0 +1,67 @@
+object_type: logos_local_workspace_standard
+trust_zone: canonical
+lifecycle_status: active
+provenance_note: "Created 2026-12-09 (T790) after the owner chose 'Local workspace + GitHub main' as the meaning of local source of truth for the Logos family."
+reason_for_inclusion: "Give the owner and every agent one definition of which local folder holds the Logos family, what GitHub main is for, and what stays local-only."
+schema_version: logos_local_workspace.v1
+owner_decision: "2026-12-09 owner decision card: Local workspace + GitHub main (T790)"
+
+source_of_truth:
+  work_in_progress_and_local_only_data: local_workspace
+  committed_files: github_main
+  rule: >-
+    Work starts in the local workspace. Committed files reach GitHub main only
+    through a branch and pull request with checks. After every merge the local
+    checkout pulls main. Nothing is edited directly on GitHub and nothing is
+    pushed to main without a pull request. Local-only data never goes to git;
+    a committed manifest records that it exists.
+
+workspace:
+  root_windows: "%USERPROFILE%\\Logos"
+  root_posix: "$HOME/Logos"
+  must_not_be_inside_cloud_sync_folder: true
+  reason: "OneDrive and similar sync clients can corrupt .git folders and race with git writes. Git already keeps the history on GitHub."
+  bootstrap_script: scripts/bootstrap_logos_workspace.ps1
+  repos:
+    - name: logos-governance-architecture
+      role: family front door, rules, registry
+      url: "https://github.com/lowelltwong-alt/logos-governance-architecture.git"
+    - name: logos-scripture-graph
+      role: canonical Scripture data plane and chunking
+      url: "https://github.com/lowelltwong-alt/logos-scripture-graph.git"
+    - name: logos-boundary-literature
+      role: boundary, reception and source intake
+      url: "https://github.com/lowelltwong-alt/logos-boundary-literature.git"
+    - name: logos-doctrine-genealogy
+      role: doctrine lineage, tradition comparison and studies
+      url: "https://github.com/lowelltwong-alt/logos-doctrine-genealogy.git"
+    - name: airca-fractal-decision-architecture
+      role: sibling decision framework (not governed by Logos)
+      url: "https://github.com/lowelltwong-alt/airca-fractal-decision-architecture.git"
+  worktrees:
+    location: "<root>\\_worktrees\\<repo>-<task_id>"
+    remove_after_merge: true
+
+local_vault:
+  root_windows: "%OneDrive%\\Logos-local-vault"
+  backed_up_by_cloud_sync: true
+  holds:
+    - raw review and chunking transcripts (for example M8 transcripts)
+    - chunk files and run outputs that cannot be regenerated from committed inputs
+    - private captures and licensed source files that may not be redistributed
+  does_not_hold:
+    - anything regenerable from committed raw sources and code (regenerate it inside the checkout instead; it is gitignored)
+    - secrets or credentials
+  layout: "<vault>\\<repo>\\<task_id or area>\\..."
+  manifest:
+    committed: true
+    location_in_owning_repo: ".ai/control/local_vault_manifest.yaml"
+    records_per_file: [relative_path, bytes, sha256, task_id, why_local_only]
+    records_content: false
+    generator: "scripts/bootstrap_logos_workspace.ps1 -VaultManifest <repo>"
+
+retired_local_copies:
+  - "Any folder named logos-fractal-theological-architecture (old name of logos-governance-architecture)"
+  - "Old scripture-graph worktrees whose task branches have merged"
+  - "Checkouts inside OneDrive, once the workspace root has a clean clone"
+retire_rule: "Before deleting an old copy, check it for uncommitted changes and local-only files and move those into a branch or the vault. Deletion is the owner's step."
