@@ -21,6 +21,13 @@ Assume one maintainer currently performs:
 - promoter
 - publisher
 
+## Owner decisions of 2026-12-09 (read before any work)
+Read `docs/governance/OWNER_DECISIONS_2026-12-09.md` first. It records the owner's
+2026-12-09 decisions across all six Logos-family repos: solo mode, handoff and commit
+conventions, task-ID collisions, V3 prefinal checks, stale-claim and overlap changes,
+source-intake rules, the lean M8 process, and the theological anthropology baseline
+(Scripture first, Nicene core, no default tradition, AI rules as wise applications).
+
 ## Live-main startup protocol for new work
 Before starting new Codex or AI-assisted repository work, treat the live GitHub `main` branch as the source of truth.
 

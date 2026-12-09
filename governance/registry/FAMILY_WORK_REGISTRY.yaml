@@ -715,3 +715,33 @@ work_items:
     related_work_ids: []
     overlap_resolution_ids: []
     completion_evidence: []
+  - work_id: WORK-GOV-OWNER-DECISION-RECORD-2026-12-09
+    repo: logos-governance-architecture
+    task_id: T720
+    objective_key: owner_decision_record_2026_12_09
+    objective: "Record the owner's 2026-12-09 decisions and merged changes in one dated file committed in all six Logos-family repos, and point each repo's agent entry file at it. Record only; no doctrine, schema, validator or data change."
+    status: active
+    board_column: in_progress
+    claim_mode: additive_write
+    claimed_paths:
+      - docs/governance/OWNER_DECISIONS_2026-12-09.md
+      - AGENTS.md
+      - CODEX_PROMPT.md
+      - .ai/handoffs/T720/handoff.md
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [agent_onboarding, owner_decision_record]
+    roadmap_refs: []
+    branch: claude/project-thread-hf2aqf
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T17:20:00Z"
+    heartbeat_at: "2026-12-09T17:50:00Z"
+    stale_after_days: 7
+    authority_ceiling: documentation_only_no_authority_grant
+    dependencies: []
+    related_work_ids: [WORK-GOV-SOLO-MODE-DOCS-001]
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "Owner asked on 2026-12-09 that every decision and change made that day be recorded so Codex is aware of it."
