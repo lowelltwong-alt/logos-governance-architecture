@@ -1,7 +1,7 @@
 object_type: family_work_registry
 trust_zone: canonical
 lifecycle_status: active
-provenance_note: "Created 2026-07-10 by Codex as the machine-readable source for active Logos-family work claims and deterministic board projection."
+provenance_note: "Created 2026-07-10 by Codex as the machine-readable source for active Logos-family work claims and deterministic board projection. Updated 2026-12-09 by Claude to register the owner-approved solo-mode documentation claim."
 reason_for_inclusion: "Agents and maintainers need one local, auditable list of work identity, scope, lease, dependencies, and overlap state before branches or worktrees are created."
 schema_version: family_work_registry.v1
 registry_id: logos_family_work_registry
@@ -687,3 +687,31 @@ work_items:
       - "Owner asked on 2026-12-09 to get everything else fixed; follow-up F-9 of docs/governance/monthly-architecture-alignment-review-2026-12-09.md."
       - "Each closed claim's merging PR was checked on GitHub; P66 had no PR of its own, and its content was confirmed on main through PR #122."
       - "Owner decision 2026-12-09T16:15:12Z: two claims that list exactly governance/registry/FAMILY_WORK_REGISTRY.yaml no longer count as a path overlap; broader claims still do. Implemented with a regression test."
+  - work_id: WORK-GOV-SOLO-MODE-DOCS-001
+    repo: logos-governance-architecture
+    task_id: SOLO-MODE-DOCS-001
+    objective_key: solo_maintainer_merge_mode_documentation
+    objective: "Record the owner's 2026-12-09 decision to run all six Logos-family repositories in solo mode: relabel the canonical ruleset spec and protection runbook as the deferred contributor-mode target, add owner pull-request bypass to the spec so applying it cannot lock the owner out, and add a re-protection checklist for when contributors join."
+    status: active
+    board_column: in_progress
+    claim_mode: exclusive_write
+    claimed_paths:
+      - .github/rulesets/main-canonical-ruleset.json
+      - docs/governance/branch-cleanup-and-protection-runbook.md
+      - docs/governance/solo-maintainer-governance.md
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [governance_authority, human_gate]
+    roadmap_refs: []
+    branch: claude/project-thread-w9hkzq
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T16:05:00Z"
+    heartbeat_at: "2026-12-09T16:30:00Z"
+    stale_after_days: 7
+    authority_ceiling: documentation_only_no_forge_settings_change
+    dependencies: []
+    related_work_ids: []
+    overlap_resolution_ids: []
+    completion_evidence: []

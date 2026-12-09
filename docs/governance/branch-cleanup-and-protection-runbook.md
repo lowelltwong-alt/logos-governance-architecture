@@ -4,9 +4,16 @@ trust_zone: canonical
 lifecycle_status: active
 provenance_note: "Created on 2026-04-08 to operationalize safe branch consolidation and GitHub self-checking controls."
 reason_for_inclusion: "Provide a repeatable process to clean branch sprawl while preserving unmerged value and enforcing coherent repository checks."
+solo_mode_note: "Updated 2026-12-09: step 1 protections are the contributor-mode target and are deferred while the owner is the sole contributor."
 ---
 
 # Branch Cleanup and Protection Runbook
+
+> **Solo mode (2026-12-09):** while the owner is the only contributor, the
+> step 1 review and required-check rules are deferred, not live. The live
+> `main` ruleset only blocks deletion and force-push. Apply step 1 using the
+> [re-protection checklist](solo-maintainer-governance.md#re-protection-checklist)
+> when a second contributor or non-owner token gets write access.
 
 ## Goal
 Safely reduce branch sprawl while preserving important unmerged work and enforcing coherent GitHub self-checks.

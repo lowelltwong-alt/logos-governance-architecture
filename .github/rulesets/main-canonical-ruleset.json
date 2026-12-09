@@ -1,8 +1,8 @@
 {
   "object_type": "github_branch_ruleset_spec",
   "trust_zone": "canonical",
-  "lifecycle_status": "active",
-  "provenance_note": "Created on 2026-04-08 to codify required branch protections for the canonical branch.",
+  "lifecycle_status": "proposed",
+  "provenance_note": "Created on 2026-04-08 to codify required branch protections for the canonical branch. Updated on 2026-12-09 (owner decision, solo mode): this spec is the contributor-mode target and is NOT applied while the owner is the sole contributor; repository admins get pull-request bypass so applying it cannot lock the owner out.",
   "reason_for_inclusion": "Provide auditable and reproducible GitHub ruleset intent aligned to governance policy.",
   "target": "branch",
   "name": "Canonical Main Branch Protection",
@@ -38,5 +38,18 @@
     "restrict_direct_pushes": true,
     "disallow_force_pushes": true
   },
-  "bypass_actors": []
+  "bypass_actors": [
+    {
+      "actor_type": "RepositoryRole",
+      "actor_id": 5,
+      "actor_name": "admin",
+      "bypass_mode": "pull_request"
+    }
+  ],
+  "solo_mode_status": {
+    "live": false,
+    "live_ruleset_today": "Protect default branch for core governance (deletion and non_fast_forward only)",
+    "apply_when": "a second contributor or a non-owner token gets write access",
+    "checklist_ref": "docs/governance/solo-maintainer-governance.md#re-protection-checklist"
+  }
 }
