@@ -55,6 +55,8 @@ This application node translates the Genesis anthropology reference slice into a
 
 ## Core governance claim
 
+This is a **prudential application**, not a direct biblical command. The teaching it applies is direct: every human being is made in God's image, male and female, and this still grounds how people may be treated after the fall (Genesis 1:27; 9:6; James 3:9), and only God fully knows the heart (1 Samuel 16:7). The specific safeguards below are the project's recommended way of honoring that teaching. (Labeled 2026-12-09; proposed and unreviewed.)
+
 If humans are image-bearing creatures rather than merely optimizable units, then AI-assisted evaluation systems should not treat persons as exhaustively representable by scores, ranks, output summaries, or machine-legible profiles.
 
 ## Practical implication
@@ -68,7 +70,7 @@ Institutions using AI for evaluation, triage, ranking, or recommendation should 
 ## Why this belongs in the first application slice
 
 This node is a practical downstream expression of:
-- Genesis 1:26-28
+- Genesis 1:26-28, Genesis 9:6 and James 3:9
 - image of God theme work
 - anthropology doctrine
 - stewardship and vocation concepts

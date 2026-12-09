@@ -105,13 +105,39 @@ Planned path notes for likely later supporting files:
 
 ## Theological source claim set
 
-### Direct theological claims carried into this bridge
+### Shared-core theological claims carried into this bridge
 
-- Christian doctrine of the Trinity matters upstream of anthropology and cannot be treated as irrelevant to downstream accounts of personhood.
-- Human beings are not reducible to machine-legible function, productivity, or optimization value.
-- Human moral agency and dignity require accountable treatment in consequential institutional decisions.
+These rest on Scripture directly and do not depend on any particular account of the Trinity:
+
+- Human beings are made in God's image and are not reducible to machine-legible function, productivity, or optimization value (Genesis 1:27; 9:6; James 3:9).
+- Human moral agency and dignity require accountable treatment in consequential institutional decisions (Romans 14:12; Leviticus 19:15).
+- Humans are made for relationship with God and neighbor (Genesis 2:18; Matthew 22:37-39).
+
+### Tradition-scoped claim (relabeled 2026-12-09)
+
+- *Tradition-scoped, disputed:* the communion of Father, Son and Spirit is a model for human personhood, so human persons are constituted by relation and institutions should reflect that relational character.
+
+This "social Trinity" move is a real theological position (for example John Zizioulas, Jürgen Moltmann, and many evangelical writers). It is sharply disputed by many orthodox scholars (for example Karen Kilby, Stephen Holmes and Lewis Ayres), who warn against reading human social ideals into God's inner life. The texts usually cited (Matthew 28:19; John 14-17; 2 Corinthians 13:14) establish the triune name and the relations of Father, Son and Spirit. They do not directly teach anything about human personhood or institutional design. John 17:21-22 ("that they may all be one, just as you, Father, are in me") is the closest text, and it concerns the unity of believers, not human nature in general.
+
+The claim is therefore carried only as a labeled tradition view. No governance rule in this repository depends on it: each of the applications below is supported by the shared-core claims above without it.
+
+### Christology mediates the path (answer to review question 3)
+
+The more direct biblical link from God to human personhood runs through Christ, who is "the image of the invisible God" (Colossians 1:15) and the true human in whom Psalm 8 is fulfilled (Hebrews 2:6-9). The preferred derivation path is:
+
+```text
+Scripture (Genesis 1:26-28; 9:6; James 3:9)
+-> image of God as God-given status of every human
+-> Christ as the true image (Colossians 1:15; Hebrews 2:6-9)
+-> anthropology / human agency
+-> prudential AI governance applications
+```
+
+The Trinity-to-personhood path shown under Purpose is kept as a tradition-scoped alternative.
 
 ### Prudential governance applications derived from those claims
+
+These are wise applications, not direct biblical commands.
 
 - AI-assisted systems should not present operational descriptions as if they exhaust human identity or worth.
 - Consequential uses of AI should preserve named human decision ownership.
@@ -145,6 +171,9 @@ This bridge is written as a shared-core draft application slice, not as a claim 
 Any stronger tradition-specific move should be marked with explicit tradition scope in a later pass.
 
 ## Review questions
+
+Questions 1, 2 and 4 are answered provisionally above (2026-12-09): the Trinity-to-personhood move is relabeled as tradition-scoped; the shared-core claims are separated from it; and the governance implications are marked prudential. Question 3: yes, Christology should mediate the path. These answers are proposed and await owner review.
+
 
 1. Does this bridge overstate the move from Trinity to personhood?
 2. Which claims are shared-core Christian claims and which require tradition-specific overlays?

@@ -56,3 +56,15 @@ The first grounding focus for this concept should be:
 - fall theme work
 - anthropology under distortion
 - later governance and AI application work on power, misuse, and overreach
+
+## Scripture grounding
+
+Scripture grounding added 2026-12-09 by an AI drafter after the biblical-faithfulness review. Quotations are from the ESV. Proposed and unreviewed until the owner or a qualified reviewer checks it.
+
+- Genesis 3 (deception, distrust, pride, blame-shifting, disordered desire)
+- Romans 3:10-23 and Romans 5:12-21 (universal sin through Adam; grace through Christ)
+- Jeremiah 17:9 (the deceitful heart) and Ephesians 2:1-3 (dead in sin by nature)
+- Romans 1:21-25 (exchanging the truth about God for a lie, and worshiping created things)
+- Psalm 115:4-8 (people who make idols "become like them," a text often used for how what we make shapes us; applying it to technology is an interpretation)
+
+The extent of sin (total depravity, wounded nature, ancestral sin) is a labeled tradition question; see `biblical_theme.fall`.

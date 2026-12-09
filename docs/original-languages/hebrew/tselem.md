@@ -63,6 +63,8 @@ problematic_glosses:
   - only physical image
 first_order_passages:
   - Genesis 1:26-28
+  - Genesis 5:3
+  - Genesis 9:6
 translation_challenges:
   - The term can be flattened in English if treated as only visual resemblance.
   - The theological meaning is often carried together with demut in ways that exceed a simple one-word gloss.
@@ -136,6 +138,21 @@ This repository should avoid reducing `tselem` to:
 - mere physical resemblance
 - a minimal abstract status term with no implications for vocation
 - a concept detachable from Genesis 1’s wider account of humanity, dominion, and created order
+
+## Other occurrences that shape the meaning
+
+Scripture grounding added 2026-12-09 by an AI drafter after the biblical-faithfulness review. Quotations are from the ESV. Proposed and unreviewed until the owner or a qualified reviewer checks it.
+
+- **Genesis 5:3** uses `tselem` and `demut` again, in swapped order, for Seth as Adam's son. The image is passed on, and the two words overlap heavily.
+- **Genesis 9:6** uses `tselem` for the reason human blood must not be shed. The image remains after the fall and grounds a moral rule.
+- Elsewhere `tselem` can mean a carved or cast image, including idols (e.g. Numbers 33:52; 2 Kings 11:18; Amos 5:26). This is part of why many scholars read Genesis 1 as saying that humans, not statues, are God's representatives in the world. That reading is common but is an interpretation, not a lexical fact.
+- The Greek Old Testament renders `tselem` as *eikon*, the word the New Testament uses for Christ as "the image of God" (2 Corinthians 4:4; Colossians 1:15) and for believers' renewal (Colossians 3:10).
+
+These glosses and occurrences are given from memory by an AI drafter and should be checked against a standard Hebrew lexicon (for example HALOT or BDB) before promotion.
+
+## Main interpretations
+
+The three main readings of what the image is (capacity, relational, royal or functional), the image and likeness question, and the effect of the fall are set out with tradition labels in `concept.imago_dei`. This lexical note does not settle them. Lexically, the royal-representative reading draws most on the "carved image" sense; the capacity and relational readings draw more on canonical and theological context than on the word itself.
 
 ## Recommended next links
 

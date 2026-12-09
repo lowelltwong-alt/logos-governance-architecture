@@ -2,18 +2,24 @@ claim_id: claim.concept.vocation.informs.application_ai_governance_genesis_const
 subject: concept.vocation
 predicate: informs
 object: application.ai_governance.genesis_anthropology_constraints
-epistemic_status: asserted
+epistemic_status: inferred
 trust_zone: proposed
 review_status: unreviewed
 evidence_refs:
+  - text.genesis.1.26-28
   - concept.vocation
-  - application.ai_governance.genesis_anthropology_constraints
 source_basis:
+  - scripture_text
   - concept
-  - application
 lineage:
   - reference_slice.genesis_anthropology
   - application_bridge.ai_governance
+application_status: prudential_application
+scripture_refs:
+  - Genesis 1:28
+  - Genesis 2:15
+  - Colossians 3:23
+  - 1 Peter 4:10
 ai_usage_posture: retrieval_ok_not_auto_promote
 reviewer: null
-notes: Concept-to-application claim showing that vocation reasoning informs downstream AI-governance design.
+notes: Concept-to-application claim showing that vocation reasoning informs downstream AI-governance design. Labeled 2026-12-09: the step from this teaching to the AI-governance node is a prudential application (a wise, recommended design), not a direct biblical command; scripture_refs name the texts it draws on.

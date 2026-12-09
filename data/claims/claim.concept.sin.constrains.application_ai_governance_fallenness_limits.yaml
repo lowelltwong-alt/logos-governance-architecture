@@ -2,18 +2,25 @@ claim_id: claim.concept.sin.constrains.application_ai_governance_fallenness_limi
 subject: concept.sin
 predicate: constrains
 object: application.ai_governance.fallenness_and_automation_limits
-epistemic_status: asserted
+epistemic_status: inferred
 trust_zone: proposed
 review_status: unreviewed
 evidence_refs:
+  - text.genesis.3.1-19
   - concept.sin
-  - application.ai_governance.fallenness_and_automation_limits
 source_basis:
+  - scripture_text
   - concept
-  - application
 lineage:
   - reference_slice.genesis_fall
   - application_bridge.ai_governance_fallenness
+application_status: prudential_application
+scripture_refs:
+  - Genesis 3:1-19
+  - Romans 3:10-23
+  - Romans 5:12
+  - Jeremiah 17:9
+  - Romans 8:20
 ai_usage_posture: retrieval_ok_not_auto_promote
 reviewer: null
-notes: Sin concept constrains AI-governance design by resisting naive assumptions that efficiency or information alone can repair moral disorder.
+notes: Sin concept constrains AI-governance design by resisting naive assumptions that efficiency or information alone can repair moral disorder. Labeled 2026-12-09: the step from this teaching to the AI-governance node is a prudential application (a wise, recommended design), not a direct biblical command; scripture_refs name the texts it draws on.
