@@ -4,6 +4,15 @@ A Logos-grounded theological source architecture for AI-era governance, making a
 
 ## Navigation
 
+**Start here for the whole Logos family.** This repo is the front door. The
+[family map](LOGOS_FAMILY_MAP.md) lists every repo and its job:
+[`logos-scripture-graph`](https://github.com/lowelltwong-alt/logos-scripture-graph) (the Bible data),
+[`logos-boundary-literature`](https://github.com/lowelltwong-alt/logos-boundary-literature) (commentary, reception, source intake),
+[`logos-doctrine-genealogy`](https://github.com/lowelltwong-alt/logos-doctrine-genealogy) (doctrine lineage, tradition comparison, studies),
+and the sibling framework
+[`airca-fractal-decision-architecture`](https://github.com/lowelltwong-alt/airca-fractal-decision-architecture).
+To set up all of them on one computer, see [local workspace](docs/governance/local-workspace.md).
+
 - **New human readers:** start with this README.
 - **Live demo:** the [project landing page](https://lowelltwong-alt.github.io/logos-governance-architecture/) traces each AI governance rule back through its claims to the Scripture text. It is generated from `data/claims` by [`scripts/build_pages_site.py`](scripts/build_pages_site.py).
 - **Recruiters and portfolio reviewers:** start with [`PORTFOLIO.md`](PORTFOLIO.md), then use its evidence manifest and AI interrogation prompt.

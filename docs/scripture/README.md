@@ -55,62 +55,12 @@ review_status: unreviewed
 review_cycle: quarterly
 ---
 
-# Scripture Layer
+# Scripture Layer (moved)
 
-This folder is the entry point for the repository's biblical text layer.
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/scripture/README.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/scripture/README.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-Its purpose is to let the project move from broad theological architecture down into:
-- biblical books
-- chapters
-- pericopes
-- verse clusters
-- interpretive questions
-- hermeneutic methods
-- competing readings
-- doctrinal implications
-- downstream governance and AI implications
-
-## Why this layer exists
-
-The project should not treat biblical references as only citations buried inside thinker pages or doctrine summaries.
-
-Instead, the repository should be able to preserve the distinction between:
-- the biblical text itself
-- a specific interpretation of that text
-- the doctrine drawn from it
-- the downstream application built from that doctrine
-
-That distinction matters for biblical scholarship, theological rigor, and ontology development.
-
-## Recommended substructure
-
-As this layer grows, it may include:
-- `genesis/`
-- planned Romans and Matthew book folders as the layer expands
-- other biblical book folders as needed
-
-Each book folder may later contain:
-- a book-level README
-- chapter-level nodes
-- pericope nodes
-- text nodes
-- links to interpretation nodes and theme nodes
-
-## Key companion layers
-
-This folder should be read together with:
-- `docs/hermeneutics/README.md`
-- `docs/biblical-themes/README.md`
-- `docs/governance/scripture-taxonomy-and-ontology.md`
-
-## Build priority
-
-The first recommended scripture buildout for this repository is:
-- Genesis 1
-- Genesis 3
-- image of God
-- fall
-- stewardship
-- vocation
-
-Those are the strongest starting points for connecting biblical text to anthropology, labor, sin, institutions, and AI governance.
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

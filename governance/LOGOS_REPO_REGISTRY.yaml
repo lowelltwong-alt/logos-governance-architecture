@@ -264,6 +264,50 @@ current_repos:
       - import_source_rows_or_source_text_without_future_authorization
       - create_graph_retrieval_or_vector_truth
       - mint_local_relationship_verbs_profiles_enum_values_or_authority_rungs
+    studies:
+      path: studies/
+      trust_zone: provisional_silver_sandbox
+      contents:
+        - studies/westminster_scripture
+      folded_from: logos-theology-anthropology-sandbox
+      owner_decision: "2026-12-09 owner decision card: Five: fold sandbox into doctrine (T790)"
+      must_not:
+        - create_doctrine_lineage_records
+        - import_source_rows_or_source_text
+        - treat_any_tradition_view_as_default
+
+sibling_repos:
+  airca-fractal-decision-architecture:
+    status: active
+    role: decision_architecture_framework_sibling
+    public_url: "https://github.com/lowelltwong-alt/airca-fractal-decision-architecture"
+    relationship: "AIRCA is the general decision architecture; LAIRCA is its Christian expression, with Logos as an example Ultimate Frame. AIRCA consumes Logos family outputs; it does not govern them."
+    governed_by_logos: false
+    may_consume:
+      - reviewed_logos_release_artifacts
+      - logos_governance_documents_as_reference
+    must_not:
+      - govern_logos_repos
+      - mutate_logos_repos
+      - supply_scripture_or_doctrine_authority
+      - treat_logos_candidate_output_as_reviewed_truth
+
+retired_repos:
+  logos-theology-anthropology-sandbox:
+    status: folded_and_archived
+    folded_into: logos-doctrine-genealogy/studies/westminster_scripture
+    last_commit_before_fold: 8812db3
+    owner_decision: "2026-12-09 owner decision card: Five: fold sandbox into doctrine (T790)"
+  logos-governed-core:
+    status: archived_private
+    note: "Earlier private canonical-source repo; superseded by the current family. Archived before 2026-12-09."
+  lairca-logos-grounded-theological-model:
+    status: archived
+    note: "Earlier LAIRCA theological model; its role now sits in this repo and in airca-fractal-decision-architecture."
+  logos-fractal-theological-architecture:
+    status: renamed
+    renamed_to: logos-governance-architecture
+    note: "Former name of this repo. Old local folders with this name are stale copies; use the local workspace in governance/LOGOS_WORKSPACE.yaml."
 
 external_advisory_connections:
   noesis-atlas:

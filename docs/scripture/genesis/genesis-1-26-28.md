@@ -42,27 +42,12 @@ source_basis:
 ai_usage_posture: retrieval_ok_not_auto_promote
 ---
 
-# Genesis 1:26-28
+# Genesis 1:26-28 (moved)
 
-## Purpose
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/scripture/genesis/genesis-1-26-28.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/scripture/genesis/genesis-1-26-28.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-This node preserves Genesis 1:26-28 as a governed scripture text object for the first reference slice of the repository.
-
-## Why this node matters
-
-This passage is one of the highest-value early texts for Logos because it sits at the intersection of:
-- creation
-- anthropology
-- image of God
-- stewardship
-- vocation
-- authority and delegated responsibility
-
-## Early buildout role
-
-This node should function as a key grounding text for:
-- anthropology doctrine work
-- image of God theme work
-- imago Dei concept work
-- stewardship and vocation concepts
-- later governance and AI application work
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.
