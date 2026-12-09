@@ -52,6 +52,22 @@ Stewardship helps connect anthropology to responsibility, dominion, labor, gover
 
 The first grounding focus for this concept should be:
 - Genesis 1:26-28
+- Genesis 2:15 ("to work it and keep it"), the main Old Testament basis for stewardship
 - image of God theme work
 - vocation and labor reasoning
 - later AI-governance application work
+
+## Scripture grounding
+
+Scripture grounding added 2026-12-09 by an AI drafter after the biblical-faithfulness review. Quotations are from the ESV. Proposed and unreviewed until the owner or a qualified reviewer checks it.
+
+"Stewardship" is a theological summary word, not a Genesis 1 term. Its basis in Scripture:
+
+- **Genesis 1:26-28.** Delegated rule (*radah*) given with the image of God.
+- **Genesis 2:15.** "The LORD God took the man and put him in the garden of Eden to work it and keep it." Rule is service and care.
+- **Psalm 24:1.** "The earth is the LORD's." What humans manage is not theirs.
+- **Luke 12:42-48 and Matthew 25:14-30.** The manager and servants entrusted with the master's goods, who must give an account.
+- **1 Corinthians 4:1-2.** "It is required of stewards that they be found faithful."
+- **1 Peter 4:10.** Using gifts "as good stewards of God's varied grace."
+
+Applying these texts to tools, systems and AI is a prudential application, not a direct biblical command.

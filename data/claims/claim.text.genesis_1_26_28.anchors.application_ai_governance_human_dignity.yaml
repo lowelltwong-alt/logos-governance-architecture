@@ -2,18 +2,26 @@ claim_id: claim.text.genesis_1_26_28.anchors.application_ai_governance_human_dig
 subject: text.genesis.1.26-28
 predicate: anchors
 object: application.ai_governance.human_dignity_non_reductive_evaluation
-epistemic_status: asserted
+epistemic_status: inferred
 trust_zone: proposed
 review_status: unreviewed
 evidence_refs:
   - text.genesis.1.26-28
-  - application.ai_governance.human_dignity_non_reductive_evaluation
 source_basis:
   - scripture_text
-  - application
 lineage:
   - reference_slice.genesis_anthropology
   - application_bridge.ai_governance
+application_status: prudential_application
+scripture_refs:
+  - Genesis 1:26-28
+  - Genesis 5:1-3
+  - Genesis 9:6
+  - Psalm 8:4-6
+  - James 3:9
+  - 1 Samuel 16:7
+  - Psalm 139:1-4
+  - Colossians 1:15
 ai_usage_posture: retrieval_ok_not_auto_promote
 reviewer: null
-notes: Genesis 1:26-28 anchors the first AI-governance application node on human dignity and non-reductive evaluation.
+notes: Genesis 1:26-28 anchors the first AI-governance application node on human dignity and non-reductive evaluation. Labeled 2026-12-09: the step from this teaching to the AI-governance node is a prudential application (a wise, recommended design), not a direct biblical command; scripture_refs name the texts it draws on.

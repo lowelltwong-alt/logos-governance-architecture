@@ -715,3 +715,48 @@ work_items:
     related_work_ids: []
     overlap_resolution_ids: []
     completion_evidence: []
+  - work_id: WORK-GOV-ANTHROPOLOGY-SCRIPTURE-GROUNDING-001
+    repo: logos-governance-architecture
+    task_id: ANTHROPOLOGY-SCRIPTURE-GROUNDING-001
+    objective_key: theological_anthropology_scripture_grounding
+    objective: "Implement the nine fixes from the 2026-12-09 biblical-faithfulness review of the theological anthropology: cite Scripture in context in the anthropology doctrine, concept, theme, text, lexical and claim files; give the Project Christian Core baseline its owner-chosen layered shape (Scripture, then the Nicene Creed as shared core, then labeled tradition overlays); add the New Testament image-of-God texts as the Christological link; relabel the Trinity-to-personhood step as tradition-scoped; and mark AI-governance rules as prudential applications rather than direct biblical commands. All content stays proposed and unreviewed."
+    status: active
+    board_column: in_progress
+    claim_mode: exclusive_write
+    claimed_paths:
+      - ontology/doctrines/imago-dei-human-dignity.md
+      - ontology/doctrines/stewardship-responsibility-and-human-judgment.md
+      - ontology/doctrines/truth-deception-and-moral-authority.md
+      - docs/doctrine/anthropology.md
+      - docs/biblical-themes/image-of-god.md
+      - docs/biblical-themes/fall.md
+      - docs/concepts/imago-dei.md
+      - docs/concepts/stewardship.md
+      - docs/concepts/sin.md
+      - docs/scripture/genesis/genesis-1-26-28.md
+      - docs/original-languages/hebrew/tselem.md
+      - docs/applications/ai-governance/trinity-personhood-human-agency-bridge.md
+      - docs/applications/ai-governance/genesis-anthropology-constraints.md
+      - docs/applications/ai-governance/human-dignity-and-non-reductive-evaluation.md
+      - examples/anthropology-to-ai-governance-derivation.md
+      - examples/doctrinal-baseline-project-christian-core.yaml
+      - data/claims/
+      - data/retrieval/
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [theological_anthropology, scripture_grounding, doctrinal_baseline, tradition_overlay, prudential_application]
+    roadmap_refs: []
+    branch: claude/project-thread-pg9sll
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T16:55:00Z"
+    heartbeat_at: "2026-12-09T16:55:00Z"
+    stale_after_days: 7
+    authority_ceiling: proposed_unreviewed_scripture_citations_and_labels_only_no_theological_authority_or_promotion
+    dependencies: []
+    related_work_ids: []
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "Owner request in the Logos Scripture Graph project thread on 2026-12-09 to carry the theological anthropology work forward faithfully to the Bible, after the review write-up of the same date."
+      - "Owner decisions 2026-12-09 on decision cards: layered baseline (Scripture, Nicene core, labeled tradition overlays, one default tradition); image of God as a status God gives every human, lived in relationship and royal calling, fulfilled in Christ; two linked roots (Genesis grounds dignity for every human, Christ shows what humans are for and renews the image)."

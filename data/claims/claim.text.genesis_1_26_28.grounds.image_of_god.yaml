@@ -11,6 +11,13 @@ source_basis:
   - scripture_text
 lineage:
   - reference_slice.genesis_anthropology
+scripture_refs:
+  - Genesis 1:26-28
+  - Genesis 5:1-3
+  - Genesis 9:6
+  - Psalm 8:4-6
+  - James 3:9
+  - Colossians 1:15
 ai_usage_posture: retrieval_ok_not_auto_promote
 reviewer: null
-notes: Primary grounding claim connecting Genesis 1:26-28 to the image of God biblical theme.
+notes: Primary grounding claim connecting Genesis 1:26-28 to the image of God biblical theme. Genesis 1:26-28 is the primary text; scripture_refs (added 2026-12-09) list the texts that must be read with it, including Genesis 9:6 and James 3:9, where Scripture itself applies the image after the fall.

@@ -2,10 +2,55 @@ id: doctrinal_baseline.project_christian_core
 object_type: doctrinal_baseline
 trust_zone: proposed
 lifecycle_status: draft
-provenance_note: "Created on 2026-04-06 as a minimal project-specific baseline for pilot doctrine assessments."
-reason_for_inclusion: "Give the Trinity pilot assessments a real scoped baseline object instead of leaving their references dangling."
+provenance_note: "Created on 2026-04-06 as a minimal project-specific baseline for pilot doctrine assessments. Filled in on 2026-12-09 by Claude with the layered shape the owner chose on a decision card that day (Scripture, then the Nicene Creed as shared core, then labeled tradition overlays), after the biblical-faithfulness review of the theological anthropology found the baseline empty."
+reason_for_inclusion: "Give the Trinity pilot and anthropology assessments a real scoped baseline object, so that no doctrine file can claim agreement against an empty placeholder."
 labels:
   preferred: Project Christian Core
-summary: A project-specific Christian baseline for pilot-level doctrinal assessment.
+summary: A layered project baseline. Scripture is the highest authority; the Nicene Creed is the shared core all included traditions confess; each tradition's distinctive teaching is carried as a labeled overlay and never presented as shared core.
 baseline_scope: project_specific
-baseline_note: Preserves a bounded project baseline without claiming universal canonical status.
+baseline_note: Preserves a bounded project baseline without claiming universal canonical status. It is a frame for labeling assessments, not a ruling on which tradition is right.
+decision_basis:
+  - "Owner decision card 2026-12-09: baseline is layered (Scripture top authority, Nicene Creed shared core, each tradition's view labeled as an overlay); the owner still names one default tradition."
+  - "Owner decision card 2026-12-09: image of God is a status God gives every human (Gen 9:6; Jas 3:9), lived out in relationship and royal calling, and fulfilled in Christ."
+  - "Owner decision card 2026-12-09: two linked roots. Genesis grounds dignity for every human regardless of faith; Christ shows what humans are for and how the image is renewed."
+layers:
+  - layer: 1
+    layer_id: scripture
+    label: Holy Scripture
+    role: highest_authority
+    scope: "The canonical books of the Old and New Testaments, read in their literary, linguistic, historical and canonical context. Every layer below is tested by Scripture and may be corrected by it."
+    rule: "A doctrine file must show its claims from Scripture with references in context. Citing a confession or thinker is not a substitute for citing Scripture."
+  - layer: 2
+    layer_id: nicene_core
+    label: Nicene-Constantinopolitan Creed (381)
+    role: shared_core
+    scope: "What every included tradition confesses together. Only claims that are taught plainly in Scripture and held across these traditions may be labeled shared core."
+    anthropology_relevant_articles:
+      - "God the Father Almighty, maker of heaven and earth, of all things visible and invisible (humans are creatures, not self-made)."
+      - "The Son, for us and for our salvation, came down from heaven and was made man (Christ is truly human; humanity is worth his taking on)."
+      - "He will come again in glory to judge the living and the dead (every person is accountable to God)."
+      - "We look for the resurrection of the dead (the body and the whole person matter and have a future)."
+    note: "The Creed does not define the image of God, the effect of the fall on the image, or how sin is inherited. Those are overlay questions."
+  - layer: 3
+    layer_id: tradition_overlays
+    label: Tradition overlays
+    role: tradition_scoped
+    rule: "Every claim that goes beyond layer 2 carries a tradition label. A disputed point is shown with the main views side by side and is not settled by the project."
+    default_overlay:
+      overlay_id: overlay.reformed.westminster_standards
+      status: proposed_pending_owner_confirmation
+      sources:
+        - "Westminster Confession of Faith (1646), especially chapters 4 (creation), 6 (fall and sin) and 9 (free will)"
+        - "Westminster Larger Catechism and Shorter Catechism (1647), especially Shorter Catechism Q10 on the image of God and the Larger Catechism on the sixth and ninth commandments"
+      reason: "The sibling sandbox repository already plans a Westminster-centered study, and the Westminster Standards state anthropology precisely with Scripture proofs, so claims can be checked against a fixed text."
+    other_overlays:
+      - overlay_id: overlay.catholic.catechism
+        sources: ["Catechism of the Catholic Church (1992), paragraphs 355-361 on the human person and 396-409 on the fall"]
+      - overlay_id: overlay.eastern_orthodox.patristic
+        sources: ["Irenaeus, Against Heresies book 5; the Orthodox distinction of image and likeness and the goal of theosis"]
+      - overlay_id: overlay.lutheran.book_of_concord
+        sources: ["Augsburg Confession article 2; Formula of Concord article 1 on original sin"]
+      - overlay_id: overlay.broad_evangelical
+        sources: ["Lausanne Covenant (1974), especially section 5 on Christian social responsibility and human dignity"]
+    verification_note: "Confession and catechism locations above are given from memory by an AI drafter and must be checked against printed editions before any assessment cites them."
+assessment_rule: "Any assessment made under this baseline must name the layer it relies on: scripture, nicene_core, or a named overlay. 'Broad Christian' may be used only for claims that sit in layer 1 or layer 2."

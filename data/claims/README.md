@@ -27,3 +27,10 @@ The first reference-slice claims should connect:
 - stewardship
 - vocation
 - Hebrew lexical terms such as `tselem` and `demut`
+
+## Optional fields added 2026-12-09
+
+- `scripture_refs`: plain Scripture references (for example `Genesis 9:6`) that a claim rests on, for texts that do not yet have their own scripture text node. `evidence_refs` stays limited to IDs that resolve to repository objects.
+- `application_status: prudential_application`: marks a claim whose step from theology to an AI-governance node is a wise, recommended application rather than a direct biblical command. Such claims use `epistemic_status: inferred`.
+
+A claim should not list its own object as evidence for itself.
