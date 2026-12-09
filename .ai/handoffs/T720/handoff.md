@@ -18,5 +18,4 @@
 ## Next agent instruction
 
 When a later owner decision changes the record, add a new dated record beside it and
-update the pointer; do not rewrite this one. Full handoff:
-`logos-scripture-graph/.ai/handoffs/T720/handoff.md`.
+update the pointer; do not rewrite this one. The full T720 handoff is in the logos-scripture-graph repo.

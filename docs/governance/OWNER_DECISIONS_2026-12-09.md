@@ -28,7 +28,7 @@ so Codex, Cursor, Claude and any other agent start from the same facts.
 - **Handoff:** every agent writes `.ai/handoffs/<task_id>/handoff.md` in the repo it
   worked in, never only in a chat or PR description (scripture-graph PR #206, T620).
 - **Branch names:** `<agent>/<task_id>-<slug>`, for example `codex/t720-...`,
-  `cursor/t720-...`, `claude/t720-...`. Human-only work keeps `feat/`, `fix/`, `docs/`.
+  `cursor/t720-...`, `claude/t720-...`. Human-only work keeps the plain feat, fix and docs prefixes.
 - **Commit trailers:** end each agent commit with `Agent: <agent> (<model>)` and
   `Task: <task_id>`. All commits are authored under the owner's GitHub identity, so the
   trailer is the only way to tell agents apart.
@@ -90,7 +90,7 @@ Faithfulness to Scripture is paramount. Owner decisions:
 - `PROJECT_STATUS.md` refreshed to current `main` (PR #204, T612). It explains the
   Job 193 vs 194 chunk count (not a defect: the OW-2 repair retired `M8-Job-093`).
 - **WEB licence terms confirmed by the owner** (public domain plus the eBible.org
-  trademark notice): `.ai/control/t612_web_licence_owner_confirmation.yaml`. That
+  trademark notice): `t612_web_licence_owner_confirmation.yaml` in the scripture-graph `.ai/control` folder. That
   record grants no publication authority.
 - **John closed** (M8 29/66, 153 chunks): PR #203 merged, with the CI fix PR #208
   (T650; book-close checkpoint PRs use research CI). PR #209 (another session) is
