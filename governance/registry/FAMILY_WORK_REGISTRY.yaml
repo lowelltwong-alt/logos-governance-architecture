@@ -720,8 +720,8 @@ work_items:
     task_id: ANTHROPOLOGY-SCRIPTURE-GROUNDING-001
     objective_key: theological_anthropology_scripture_grounding
     objective: "Implement the nine fixes from the 2026-12-09 biblical-faithfulness review of the theological anthropology: cite Scripture in context in the anthropology doctrine, concept, theme, text, lexical and claim files; give the Project Christian Core baseline its owner-chosen layered shape (Scripture, then the Nicene Creed as shared core, then labeled tradition overlays); add the New Testament image-of-God texts as the Christological link; relabel the Trinity-to-personhood step as tradition-scoped; and mark AI-governance rules as prudential applications rather than direct biblical commands. All content stays proposed and unreviewed."
-    status: active
-    board_column: in_progress
+    status: awaiting_review
+    board_column: review
     claim_mode: exclusive_write
     claimed_paths:
       - ontology/doctrines/imago-dei-human-dignity.md
@@ -747,7 +747,7 @@ work_items:
     roadmap_refs: []
     branch: claude/project-thread-pg9sll
     issue_url: null
-    pr_url: null
+    pr_url: https://github.com/lowelltwong-alt/logos-governance-architecture/pull/132
     owner: Lowell Wong
     agent: Claude
     started_at: "2026-12-09T16:55:00Z"
