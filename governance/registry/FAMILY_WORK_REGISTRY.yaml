@@ -1,7 +1,7 @@
 object_type: family_work_registry
 trust_zone: canonical
 lifecycle_status: active
-provenance_note: "Created 2026-07-10 by Codex as the machine-readable source for active Logos-family work claims and deterministic board projection."
+provenance_note: "Created 2026-07-10 by Codex as the machine-readable source for active Logos-family work claims and deterministic board projection. Updated 2026-12-09 by Claude to register the owner-approved solo-mode documentation claim."
 reason_for_inclusion: "Agents and maintainers need one local, auditable list of work identity, scope, lease, dependencies, and overlap state before branches or worktrees are created."
 schema_version: family_work_registry.v1
 registry_id: logos_family_work_registry
@@ -17,6 +17,12 @@ enforcement:
   stale_claim_routes_to_owner_not_auto_close: true
   github_project_is_projection_not_authority: true
 overlap_resolutions:
+  - resolution_id: OVERLAP-SOLO-MODE-DOCS-REGISTRY-001
+    owner_decision_ref: owner_decision_card_2026-12-09_full_solo_mode
+    affected_work_ids: [WORK-GOV-SOLO-MODE-DOCS-001, WORK-GOV-REPO-RESIDUE-REMOTE-REPAIR-001]
+    decision: allow_parallel_with_recorded_boundaries
+    decided_at: "2026-12-09T16:04:55Z"
+    rationale: "The solo-mode documentation claim touches FAMILY_WORK_REGISTRY.yaml only to append its own claim, this resolution, and one provenance-note sentence. It touches no validator, workflow, report, or dependency-map path held by the stale residue-repair claim, which is preserved unmodified."
   - resolution_id: OVERLAP-T468-T469-ISOLATION-001
     owner_decision_ref: owner_request_2026-07-10_commit_t469_without_losing_parallel_work
     affected_work_ids: [WORK-SCR-T468-W2-2, WORK-SCR-T469]
@@ -609,3 +615,31 @@ work_items:
       - "The validator now reads immutable index objects by default, supports exact-ref and all-origin-head modes, fails closed on malformed Git/text-like inputs, and detects bounded encoded or invisible-control obfuscations plus user-profile attachment paths. A daily read-only fetch-and-scan workflow is registered."
       - "Independent staged-diff review found and blocked one ASCII-control locator bypass; direct and encoded regressions were added. Subsequent current-head review found and blocked Python splitlines control-separator and Unix root/home-relative attachment-path gaps; the validator now splits only true line boundaries, covers /root and ~ Codex profiles, and the focused validator/contract suite passed 69. Governance dependency-map validation passed."
       - "The Augustine whole-node no-cite gate remains byte-identical at blob 1b68838d9ba92e74b5341c602ef647864f924b55 and qualified patristics review remains pending."
+  - work_id: WORK-GOV-SOLO-MODE-DOCS-001
+    repo: logos-governance-architecture
+    task_id: SOLO-MODE-DOCS-001
+    objective_key: solo_maintainer_merge_mode_documentation
+    objective: "Record the owner's 2026-12-09 decision to run all six Logos-family repositories in solo mode: relabel the canonical ruleset spec and protection runbook as the deferred contributor-mode target, add owner pull-request bypass to the spec so applying it cannot lock the owner out, and add a re-protection checklist for when contributors join."
+    status: active
+    board_column: in_progress
+    claim_mode: exclusive_write
+    claimed_paths:
+      - .github/rulesets/main-canonical-ruleset.json
+      - docs/governance/branch-cleanup-and-protection-runbook.md
+      - docs/governance/solo-maintainer-governance.md
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [governance_authority, human_gate]
+    roadmap_refs: []
+    branch: claude/project-thread-w9hkzq
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T16:05:00Z"
+    heartbeat_at: "2026-12-09T16:30:00Z"
+    stale_after_days: 7
+    authority_ceiling: documentation_only_no_forge_settings_change
+    dependencies: []
+    related_work_ids: [WORK-GOV-REPO-RESIDUE-REMOTE-REPAIR-001]
+    overlap_resolution_ids: [OVERLAP-SOLO-MODE-DOCS-REGISTRY-001]
+    completion_evidence: []
