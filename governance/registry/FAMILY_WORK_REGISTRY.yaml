@@ -785,8 +785,8 @@ work_items:
     task_id: T790
     objective_key: legacy_docs_move_redirects
     objective: "Owner-approved (2026-12-09 decision card 'Yes, in small PRs'): replace legacy docs that moved to boundary-literature and scripture-graph with redirect stubs and record the moves in a migration log. Docs only; data files stay until a further owner decision."
-    status: active
-    board_column: in_progress
+    status: merged
+    board_column: done
     claim_mode: additive_write
     claimed_paths:
       - docs/noncanonical/**
@@ -803,7 +803,7 @@ work_items:
     roadmap_refs: []
     branch: claude/project-thread-szc46g
     issue_url: null
-    pr_url: null
+    pr_url: "https://github.com/lowelltwong-alt/logos-governance-architecture/pull/136"
     owner: Lowell Wong
     agent: Claude
     started_at: "2026-12-09T19:05:00Z"
@@ -815,3 +815,32 @@ work_items:
     overlap_resolution_ids: []
     completion_evidence:
       - "boundary-literature PR #21 merged 2026-12-09"
+  - work_id: WORK-GOV-T790-LEGACY-LABEL-001
+    repo: logos-governance-architecture
+    task_id: T790
+    objective_key: legacy_data_label
+    objective: "Owner decision 2026-12-09 ('Keep in place, labelled legacy'): add a legacy banner to the data/claims and data/graph READMEs and record the decision in the migration log. No data change."
+    status: active
+    board_column: in_progress
+    claim_mode: additive_write
+    claimed_paths:
+      - data/claims/README.md
+      - data/graph/README.md
+      - governance/LEGACY_CONTENT_MIGRATION_LOG.yaml
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [repo_topology, legacy_migration]
+    roadmap_refs: []
+    branch: claude/project-thread-szc46g
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T19:10:00Z"
+    heartbeat_at: "2026-12-09T19:12:00Z"
+    stale_after_days: 7
+    authority_ceiling: documentation_only
+    dependencies: [WORK-GOV-T790-LEGACY-MOVE-001]
+    related_work_ids: []
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "Owner decision card answered 2026-12-09 19:09 UTC."

@@ -1,5 +1,12 @@
 # Graph and Concordance Layer
 
+> **Legacy (owner decision 2026-12-09, T790).** These files are sample data from when this
+> repo held the whole project. They stay here as reference so this repo's retrieval demo and
+> checks keep working, and they will move to their inventoried homes
+> (`governance/LEGACY_CONTENT_OWNERSHIP_INVENTORY.yaml`) once the target repos accept them.
+> They are not the family's Scripture data (that is `logos-scripture-graph`) or doctrine
+> records (`logos-doctrine-genealogy`). See `governance/LEGACY_CONTENT_MIGRATION_LOG.yaml`.
+
 ## Purpose
 
 This folder is the entry point for the repository's graph-oriented and machine-readable concordance work. This graph layer also now supports a future primary-sources domain, including witness objects, fragment objects, transcriptions, passage reconstructions, lexical evidence objects, and translation comparison objects. That future domain should remain governed by the same identity, trust, provenance, and validation rules as the rest of the graph architecture.
