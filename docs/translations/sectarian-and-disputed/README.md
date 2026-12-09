@@ -32,21 +32,12 @@ review_status: unreviewed
 review_cycle: quarterly
 ---
 
-# Sectarian and Disputed Translations
+# Sectarian and Disputed Translations (moved)
 
-This folder is for translations that require stronger caution because of one or more of the following:
-- sectarian control
-- doctrinally tendentious renderings
-- disputed textual-base claims
-- unsupported or misleading provenance claims
-- high manipulation risk
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/translations/sectarian-and-disputed/README.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/translations/sectarian-and-disputed/README.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-## Core rule
-
-No translation in this folder should be treated as a primary doctrinal witness by default.
-
-Each node should document why it is being classified here and what it may still be used for, such as:
-- comparison
-- movement history
-- translation analysis
-- doctrinal boundary-setting
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

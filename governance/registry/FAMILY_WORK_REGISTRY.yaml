@@ -750,8 +750,8 @@ work_items:
     task_id: T790
     objective_key: logos_family_hub_and_local_workspace
     objective: "Owner-approved consolidation (2026-12-09 decision cards): register AIRCA as a sibling and the folded sandbox as retired, point the front door at the whole family, and add the local workspace standard and bootstrap script. No doctrine, schema or data change."
-    status: active
-    board_column: in_progress
+    status: merged
+    board_column: done
     claim_mode: additive_write
     claimed_paths:
       - governance/LOGOS_REPO_REGISTRY.yaml
@@ -767,7 +767,7 @@ work_items:
     roadmap_refs: []
     branch: claude/project-thread-szc46g
     issue_url: null
-    pr_url: null
+    pr_url: "https://github.com/lowelltwong-alt/logos-governance-architecture/pull/135"
     owner: Lowell Wong
     agent: Claude
     started_at: "2026-12-09T18:45:00Z"
@@ -778,4 +778,40 @@ work_items:
     related_work_ids: [WORK-GOV-OWNER-DECISION-RECORD-2026-12-09]
     overlap_resolution_ids: []
     completion_evidence:
+      - "PR #135 merged 2026-12-09"
       - "Owner decision cards answered 2026-12-09 18:38-18:39 UTC in the project thread."
+  - work_id: WORK-GOV-T790-LEGACY-MOVE-001
+    repo: logos-governance-architecture
+    task_id: T790
+    objective_key: legacy_docs_move_redirects
+    objective: "Owner-approved (2026-12-09 decision card 'Yes, in small PRs'): replace legacy docs that moved to boundary-literature and scripture-graph with redirect stubs and record the moves in a migration log. Docs only; data files stay until a further owner decision."
+    status: active
+    board_column: in_progress
+    claim_mode: additive_write
+    claimed_paths:
+      - docs/noncanonical/**
+      - docs/canon/augustine/**
+      - docs/scripture/**
+      - docs/original-languages/**
+      - docs/manuscripts/**
+      - docs/translations/**
+      - docs/primary-sources/**
+      - governance/LEGACY_CONTENT_MIGRATION_LOG.yaml
+      - .ai/handoffs/T790/handoff.md
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [repo_topology, legacy_migration]
+    roadmap_refs: []
+    branch: claude/project-thread-szc46g
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T19:05:00Z"
+    heartbeat_at: "2026-12-09T19:10:00Z"
+    stale_after_days: 7
+    authority_ceiling: documentation_redirects_only
+    dependencies: [WORK-GOV-T790-FAMILY-HUB-001]
+    related_work_ids: []
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "boundary-literature PR #21 merged 2026-12-09"

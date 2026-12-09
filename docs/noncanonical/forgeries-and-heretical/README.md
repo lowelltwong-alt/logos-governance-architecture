@@ -33,26 +33,12 @@ review_status: unreviewed
 review_cycle: quarterly
 ---
 
-# Forgeries and Heretical Sources
+# Forgeries and Heretical Sources (moved)
 
-This folder is for high-risk texts that require the strongest boundary controls in the repository.
+This note moved on 2026-12-09 (T790) to
+[logos-boundary-literature/docs/legacy-from-governance/noncanonical/forgeries-and-heretical/README.md](https://github.com/lowelltwong-alt/logos-boundary-literature/blob/main/docs/legacy-from-governance/noncanonical/forgeries-and-heretical/README.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-boundary-literature PR #21).
 
-These sources may be documented for:
-- historical awareness
-- comparative theology
-- boundary-setting
-- reception history
-
-They should not be used to establish doctrine.
-
-## Required handling rule
-
-Any node in this folder should include:
-- explicit classification fields
-- a warning block near the top of the file
-- a clear statement of what the source may and may not be used for
-
-## Default assumption
-
-Unless explicitly overridden with strong justification, the default use-case limit for this folder is:
-- `do_not_use_for_doctrine`
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

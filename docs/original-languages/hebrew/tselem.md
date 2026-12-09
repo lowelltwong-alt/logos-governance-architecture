@@ -83,66 +83,12 @@ interpretive_risks:
   - collapsing image and likeness into a simplistic synonym pair
 ---
 
-# tselem
+# tselem (moved)
 
-## Why this term matters
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/original-languages/hebrew/tselem.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/original-languages/hebrew/tselem.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-`tselem` is one of the key lexical nodes for the project because it sits directly inside Genesis 1:26–28 and therefore inside any serious Christian account of the human person, dignity, vocation, stewardship, and authority.
-
-For this repository, the term matters because anthropology is upstream of AI governance. If the human person is image-bearing in a thick theological sense, then governance cannot treat persons as merely reducible to outputs, scores, or machine-legible profiles.
-
-## Primary passage
-
-The central first-order passage is Genesis 1:26–28, where humanity is described using `tselem` together with `demut`.
-
-## Basic lexical note
-
-The standard gloss is usually “image,” but that English rendering can be too thin if readers assume only visual resemblance or static representation.
-
-Within the theological architecture of this repository, `tselem` should be treated as a term requiring doctrinal and contextual interpretation rather than a self-explanatory English equivalent.
-
-## Why it is translation-sensitive
-
-The term is translation-sensitive because:
-- English "image" can sound flatter than the theological freight the term carries
-- different modern languages may preserve slightly different emphases
-- the doctrinal importance of the term is shaped by book context, canonical context, and theological tradition
-
-This means the repository should not treat an English gloss alone as sufficient lexical analysis.
-
-## Cross-language note
-
-Useful renderings may appear in multiple modern languages, but no single target-language gloss should be assumed to exhaust the semantic range.
-
-For example:
-- English often uses “image”
-- Chinese often uses 形像
-- Russian often uses образ
-
-These may overlap strongly while still carrying different associative pressures in theological and cultural use.
-
-## Relation to doctrine and governance
-
-`tselem` is especially relevant to:
-- concept.imago_dei
-- theological anthropology
-- dignity and irreducibility of the person
-- delegated authority and stewardship
-- limits on reductive AI categorization
-
-## Interpretive caution
-
-This repository should avoid reducing `tselem` to:
-- mere physical resemblance
-- a minimal abstract status term with no implications for vocation
-- a concept detachable from Genesis 1’s wider account of humanity, dominion, and created order
-
-## Recommended next links
-
-This node should later connect more explicitly to:
-- `term.hebrew.demut`
-- `term.hebrew.radah`
-- `text.genesis.1.26-28`
-- `biblical_theme.image_of_god`
-- `concept.imago_dei`
-- comparison nodes on anthropological interpretation across traditions
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

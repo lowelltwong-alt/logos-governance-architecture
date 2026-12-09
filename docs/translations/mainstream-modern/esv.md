@@ -71,36 +71,12 @@ when_used_in_repo:
   - default modern English comparison witness when not otherwise specified
 ---
 
-# English Standard Version (ESV)
+# English Standard Version (ESV) (moved)
 
-## Why this translation matters
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/translations/mainstream-modern/esv.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/translations/mainstream-modern/esv.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-The ESV is a useful mainstream modern translation node for the repository because it is widely used, textually transparent in mainstream terms, and generally suitable as a modern English witness for doctrinal and theological comparison.
-
-## Why it belongs in the mainstream-modern layer
-
-It is not treated here as uniquely authoritative or neutral in every respect. But it is broad enough, stable enough, and well documented enough to serve as one of the repository's primary modern English comparison points.
-
-## Translation philosophy
-
-The ESV is commonly described as essentially literal. That makes it valuable when the repository wants a modern English rendering that remains comparatively close to source-language structure and familiar theological diction.
-
-## Strengths
-
-The ESV is especially useful for:
-- mainstream doctrinal comparison
-- tracing lexical and conceptual continuity across English renderings
-- providing a stable modern witness in theological and governance-oriented argument
-
-## Limits
-
-The ESV should still be treated as a translation, not as the source text itself.
-
-It can carry:
-- interpretive pressure from English theological tradition
-- stylistic decisions that shape how a reader hears a term or passage
-- some confessional register associated with conservative evangelical usage
-
-## Repository use
-
-In this repository, the ESV may be used as a mainstream modern English witness, especially when paired with original-language, manuscript, and alternative translation nodes.
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

@@ -30,12 +30,12 @@ review_status: unreviewed
 review_cycle: quarterly
 ---
 
-# Deuterocanonical Sources
+# Deuterocanonical Sources (moved)
 
-This folder is for texts received as scripture in some Christian traditions but not in others.
+This note moved on 2026-12-09 (T790) to
+[logos-boundary-literature/docs/legacy-from-governance/noncanonical/deuterocanonical/README.md](https://github.com/lowelltwong-alt/logos-boundary-literature/blob/main/docs/legacy-from-governance/noncanonical/deuterocanonical/README.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-boundary-literature PR #21).
 
-These should not be treated as identical in status across traditions. Each node should specify:
-- canonical status
-- confessional reception
-- doctrinal alignment
-- allowed use in this repository
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.

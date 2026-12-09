@@ -39,20 +39,12 @@ source_basis:
 ai_usage_posture: retrieval_ok_not_auto_promote
 ---
 
-# Genesis 3:1-19
+# Genesis 3:1-19 (moved)
 
-## Purpose
+This note moved on 2026-12-09 (T790) to
+[logos-scripture-graph/docs/legacy-from-governance/scripture/genesis/genesis-3-1-19.md](https://github.com/lowelltwong-alt/logos-scripture-graph/blob/main/docs/legacy-from-governance/scripture/genesis/genesis-3-1-19.md),
+its home under the legacy content ownership inventory, on the owner's decision to move
+legacy content out of this repo in small PRs (logos-scripture-graph PR #219).
 
-This node preserves Genesis 3:1-19 as a governed scripture text object for the fall and institutional-limits reference slice.
-
-## Why this node matters
-
-This passage is one of the highest-value early texts for Logos because it explains rebellion, deception, distorted desire, blame, toil, curse, and the corruption of creaturely vocation.
-
-## Early buildout role
-
-This node should function as a key grounding text for:
-- fall theme work
-- sin concept work
-- realistic institutional reasoning
-- non-utopian AI governance constraints
+This redirect keeps old links working. The full text and history before the move stay in
+this repo's git history.
