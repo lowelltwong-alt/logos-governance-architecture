@@ -65,6 +65,22 @@ now exists as an active scaffold. Future runtime consumers must receive
 validated release artifacts and must not treat execution output, boundary
 claims, or doctrine-profile labels as canonical Scripture authority.
 
+## Sibling and Studies (2026-12-09)
+
+```mermaid
+flowchart LR
+  LOGOS["Logos family<br/>(governance, scripture, boundary, doctrine)"]
+  STUDIES["logos-doctrine-genealogy/studies<br/>provisional silver-sandbox studies"]
+  AIRCA["airca-fractal-decision-architecture<br/>sibling decision framework"]
+
+  LOGOS -->|"reviewed release artifacts and reference docs"| AIRCA
+  AIRCA -. "does not govern or mutate" .-> LOGOS
+  STUDIES -. "not canonical; no lineage records" .-> LOGOS
+```
+
+`logos-theology-anthropology-sandbox` was folded into
+`logos-doctrine-genealogy/studies/` and archived (owner decision, T790).
+
 ## Flow Rules
 
 - Governance policy flows from `logos-governance-architecture` to child repos.

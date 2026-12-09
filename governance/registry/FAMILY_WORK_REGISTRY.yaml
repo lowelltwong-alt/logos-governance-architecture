@@ -745,3 +745,37 @@ work_items:
     overlap_resolution_ids: []
     completion_evidence:
       - "Owner asked on 2026-12-09 that every decision and change made that day be recorded so Codex is aware of it."
+  - work_id: WORK-GOV-T790-FAMILY-HUB-001
+    repo: logos-governance-architecture
+    task_id: T790
+    objective_key: logos_family_hub_and_local_workspace
+    objective: "Owner-approved consolidation (2026-12-09 decision cards): register AIRCA as a sibling and the folded sandbox as retired, point the front door at the whole family, and add the local workspace standard and bootstrap script. No doctrine, schema or data change."
+    status: active
+    board_column: in_progress
+    claim_mode: additive_write
+    claimed_paths:
+      - governance/LOGOS_REPO_REGISTRY.yaml
+      - governance/LOGOS_WORKSPACE.yaml
+      - LOGOS_FAMILY_MAP.md
+      - DATA_FLOW_MAP.md
+      - README.md
+      - docs/governance/local-workspace.md
+      - scripts/bootstrap_logos_workspace.ps1
+      - .ai/handoffs/T790/handoff.md
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [repo_topology, agent_onboarding]
+    roadmap_refs: []
+    branch: claude/project-thread-szc46g
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T18:45:00Z"
+    heartbeat_at: "2026-12-09T18:55:00Z"
+    stale_after_days: 7
+    authority_ceiling: documentation_and_registry_topology_only
+    dependencies: []
+    related_work_ids: [WORK-GOV-OWNER-DECISION-RECORD-2026-12-09]
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "Owner decision cards answered 2026-12-09 18:38-18:39 UTC in the project thread."
