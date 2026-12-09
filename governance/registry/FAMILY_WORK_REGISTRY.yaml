@@ -609,3 +609,32 @@ work_items:
       - "The validator now reads immutable index objects by default, supports exact-ref and all-origin-head modes, fails closed on malformed Git/text-like inputs, and detects bounded encoded or invisible-control obfuscations plus user-profile attachment paths. A daily read-only fetch-and-scan workflow is registered."
       - "Independent staged-diff review found and blocked one ASCII-control locator bypass; direct and encoded regressions were added. Subsequent current-head review found and blocked Python splitlines control-separator and Unix root/home-relative attachment-path gaps; the validator now splits only true line boundaries, covers /root and ~ Codex profiles, and the focused validator/contract suite passed 69. Governance dependency-map validation passed."
       - "The Augustine whole-node no-cite gate remains byte-identical at blob 1b68838d9ba92e74b5341c602ef647864f924b55 and qualified patristics review remains pending."
+  - work_id: WORK-GOV-ALIGNMENT-REVIEW-CATCHUP-2026-12
+    repo: logos-governance-architecture
+    task_id: ALIGNMENT-REVIEW-CATCHUP-2026-12
+    objective_key: monthly_architecture_alignment_review_catchup_2026_06_to_2026_12
+    objective: "Record one consolidated catch-up monthly architecture alignment review covering the June through December 2026 review issues (#50, #69, #112, #123, #124, #127, #128), and refresh the generated retrieval-neighborhood freshness timestamps so the existing 30-day freshness validator passes again. Docs and generated-timestamp changes only; no doctrine, claim, graph, source, schema, validator, or workflow change."
+    status: active
+    board_column: in_progress
+    claim_mode: additive_write
+    claimed_paths:
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+      - docs/governance/monthly-architecture-alignment-review-2026-12-09.md
+      - data/retrieval/
+    semantic_tags: [governance_review, alignment_review, retrieval_freshness, human_gate]
+    roadmap_refs: [MONTHLY-ARCHITECTURE-ALIGNMENT-REVIEW]
+    branch: claude/project-thread-o0ihp3
+    issue_url: https://github.com/lowelltwong-alt/logos-governance-architecture/issues/128
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T16:00:00Z"
+    heartbeat_at: "2026-12-09T16:00:00Z"
+    stale_after_days: 7
+    authority_ceiling: non_authorizing_review_record_and_generated_timestamp_refresh_only
+    dependencies: [WORK-GOV-FAMILY-COORD-001]
+    related_work_ids: []
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "Owner request in the Logos Scripture Graph project thread on 2026-12-09 to clear the governance review backlog and move fast while the repository has a single maintainer."
+      - "Retrieval neighborhoods regenerated with scripts/generate_retrieval_neighborhoods.py from main 83fb2d0; only generated_at changed in the 20 bundle files; validate_retrieval_neighborhoods.py passed."
