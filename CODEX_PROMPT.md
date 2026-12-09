@@ -1,3 +1,7 @@
+> **Before using this prompt:** read `docs/governance/OWNER_DECISIONS_2026-12-09.md`
+> (owner decisions of 2026-12-09 for the whole Logos family) and `AGENTS.md`. The task
+> below is an older one-off prompt; live `main` and the decision record take precedence.
+
 We are continuing `lowelltwong-alt/logos-governance-architecture` (formerly `logos-fractal-theological-architecture`) after PR #38 merged the live-main sync rule.
 
 Create branch `feature/human-person-formation-core-slice` from live `main` after running the standard live-main startup protocol from `AGENTS.md`.
