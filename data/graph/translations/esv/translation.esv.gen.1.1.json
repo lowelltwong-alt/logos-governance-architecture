@@ -118,5 +118,15 @@
     "interpretation_nodes": [],
     "cross_reference_edges": []
   },
-  "subnodes": []
+  "subnodes": [],
+  "rights": {
+    "copyright_notice": "Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated into any other language.",
+    "rights_holder": "Crossway",
+    "permissions_url": "https://www.crossway.org/rights-and-permissions/esv/",
+    "use_basis": "short_quotation_within_publisher_limit (1 verse; limit 500 verses)",
+    "trademark_note": "ESV and English Standard Version are registered trademarks of Crossway.",
+    "known_conflict": "Crossway's permissions page (checked 2026-12-09) states the ESV text may not be used, accessed or processed by any AI system. The owner chose to keep this single verse with the notice; do not add further ESV text.",
+    "owner_decision": "Ama (owner), 2026-12-09 19:14:49 UTC: 'Keep it, add Crossway notice' (decision card, project thread 'Collect respected Bible translations and sources'; scripture-graph T960).",
+    "rights_checked_at": "2026-12-09"
+  }
 }
