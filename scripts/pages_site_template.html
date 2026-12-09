@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<!--
+object_type: pages_site_template
+trust_zone: proposed
+lifecycle_status: active
+provenance_note: Created 2026-12-09 by Claude under task T960 at the owner's request.
+reason_for_inclusion: Public landing page for the Logos project family. Rendered by
+  scripts/build_pages_site.py from data/claims. A read-only projection with no authority.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logos: a trust layer for AI-assisted Christian knowledge work</title>
+<meta name="description" content="Logos makes the assumptions behind AI governance explicit: every rule traces back through typed, reviewable claims to its source.">
+<style>
+:root {
+  --bg: #faf8f4; --panel: #ffffff; --ink: #1d2430; --muted: #5d6675; --line: #e2ddd3;
+  --accent: #8a5a16; --accent-soft: #f4ead8; --warn: #9a4b00; --warn-soft: #fdf1e0;
+  --ok: #24613f; --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171c; --panel: #1c2027; --ink: #e8e6e1; --muted: #a0a7b3; --line: #2e343e;
+    --accent: #e0b064; --accent-soft: #2e2618; --warn: #f0b673; --warn-soft: #33260f; --ok: #7fc79c;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.55;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 0 20px 64px; }
+a { color: var(--accent); }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 5vw, 3.1rem);
+  line-height: 1.12; margin: 0 0 16px; letter-spacing: -0.01em; }
+h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 56px 0 8px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem;
+  color: var(--accent); font-weight: 600; }
+header.hero { padding: 72px 0 28px; }
+.lede { font-size: 1.18rem; color: var(--muted); max-width: 46em; }
+.cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none;
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink); font-weight: 600; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+blockquote { margin: 28px 0 0; padding: 14px 18px; border-left: 3px solid var(--accent);
+  background: var(--accent-soft); border-radius: 0 8px 8px 0; font-family: Georgia, serif; font-size: 1.1rem; }
+.sub { color: var(--muted); max-width: 48em; margin: 0 0 20px; }
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.card h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+.tag { display: inline-block; font-size: 0.72rem; padding: 2px 8px; border-radius: 99px;
+  border: 1px solid var(--line); color: var(--muted); margin: 0 4px 6px 0; white-space: nowrap; }
+.tag.warn { color: var(--warn); background: var(--warn-soft); border-color: transparent; }
+.tag.kind { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
+.notice { background: var(--warn-soft); color: var(--warn); border-radius: 8px; padding: 10px 14px;
+  font-size: 0.92rem; margin: 0 0 16px; }
+.picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.picker button { font: inherit; cursor: pointer; padding: 9px 14px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink); text-align: left; }
+.picker button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+.trace { display: grid; gap: 0; }
+.layer { border-left: 2px solid var(--line); padding: 0 0 18px 18px; margin-left: 8px; position: relative; }
+.layer::before { content: ""; position: absolute; left: -7px; top: 4px; width: 12px; height: 12px;
+  border-radius: 50%; background: var(--accent); }
+.layer:last-child { border-left-color: transparent; }
+.layer-title { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 8px; }
+.nodes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.node { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; }
+.node b { display: block; }
+.node code, .claim code { font-family: var(--mono); font-size: 0.74rem; color: var(--muted); word-break: break-all; }
+details.claim { background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+  padding: 8px 12px; margin-top: 6px; }
+details.claim summary { cursor: pointer; }
+details.claim .pred { color: var(--accent); font-weight: 600; }
+details.claim dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 10px 0 4px; font-size: 0.9rem; }
+details.claim dt { color: var(--muted); }
+details.claim dd { margin: 0; }
+pre.chain { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px;
+  overflow-x: auto; font-family: var(--mono); font-size: 0.86rem; margin: 0; }
+footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+  <div class="eyebrow">Logos project family</div>
+  <h1>A trust layer for AI-assisted Christian knowledge work</h1>
+  <p class="lede">How can AI help with Scripture, history, doctrine and institutional decisions
+  without model output quietly becoming source authority? Logos answers with structure, not a larger
+  prompt: typed evidence, explicit authority boundaries, provenance, deterministic validators and
+  human gates, spread across a family of repositories joined by contracts.</p>
+  <div class="cta">
+    <a class="btn primary" href="#trace">Trace a rule to its source</a>
+    <a class="btn" id="brief-link" href="#">Read the project brief</a>
+    <a class="btn" id="repo-link" href="#">View on GitHub</a>
+  </div>
+  <blockquote>No decision architecture is neutral. No model output can certify its own governance validity.</blockquote>
+</header>
+
+<section id="trace">
+  <h2>Trace an AI governance rule back to its source</h2>
+  <p class="sub">Pick a governance application. The page walks the claim graph backwards and shows every
+  claim that rule rests on, from manuscript witness and Scripture text through theme, concept and doctrine.
+  Each step is a separate record with its own status, so nothing is asserted by proximity.</p>
+  <p class="notice" id="status-notice"></p>
+  <div class="picker" id="picker" role="group" aria-label="Governance application"></div>
+  <div class="trace" id="trace-out" aria-live="polite"></div>
+</section>
+
+<section>
+  <h2>The derivation pattern</h2>
+  <p class="sub">Every rule in the family is meant to be reachable along this chain. The purpose is not to
+  make decisions mechanical. It is to stop hidden assumptions from silently becoming automated power.</p>
+<pre class="chain">Theological / moral source
+  -> anthropological claim
+  -> ethical implication
+  -> governance requirement
+  -> design constraint
+  -> AI workflow rule
+  -> review obligation
+  -> audit evidence</pre>
+</section>
+
+<section>
+  <h2>The repository family</h2>
+  <p class="sub">Each plane has one job and an explicit limit. A supporting plane can supply context but
+  can never silently acquire higher authority. Maturity labels are deliberately honest.</p>
+  <div class="grid">
+    <div class="card"><span class="tag kind">Control plane</span><span class="tag">Active</span>
+      <h3><a href="https://github.com/lowelltwong-alt/logos-governance-architecture">logos-governance-architecture</a></h3>
+      <p>Registries, schemas, trust zones, cross-repo contracts and validators. Owns authority direction for the family.</p></div>
+    <div class="card"><span class="tag kind">Data plane</span><span class="tag">Active</span>
+      <h3><a href="https://github.com/lowelltwong-alt/logos-scripture-graph">logos-scripture-graph</a></h3>
+      <p>Deterministic 66-book Scripture substrate: ingest, boundary-aware chunking, provenance and validation.</p></div>
+    <div class="card"><span class="tag kind">Support plane</span><span class="tag">Early, gated intake</span>
+      <h3><a href="https://github.com/lowelltwong-alt/logos-boundary-literature">logos-boundary-literature</a></h3>
+      <p>Source and reception metadata, trust tiers and contamination controls for material outside the canon. A text is stored only with a signed review record.</p></div>
+    <div class="card"><span class="tag kind">Lineage plane</span><span class="tag">Scaffold, data-free</span>
+      <h3><a href="https://github.com/lowelltwong-alt/logos-doctrine-genealogy">logos-doctrine-genealogy</a></h3>
+      <p>Schemas, admission gates and fail-closed validators, built before any doctrine-lineage data exists. Also hosts provisional research studies.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>What this demonstrates</h2>
+  <div class="grid">
+    <div class="card"><h3>Authority is typed, not implied</h3><p>Source, interpretation, doctrine and workflow authority are separate. Graph edges, embeddings and agent consensus are candidates, never self-certifying truth.</p></div>
+    <div class="card"><h3>Fail-closed by default</h3><p>A missing locator, weak source or unresolved human gate keeps a candidate out of the governed record. Validators run in CI on every change.</p></div>
+    <div class="card"><h3>Honest maturity labels</h3><p>Specifications are labelled as specifications and scaffolds as scaffolds, so a roadmap cannot pass for delivery.</p></div>
+  </div>
+</section>
+
+<footer>
+  <p>This page is generated from the governed claim records in <code>data/claims</code> by
+  <code>scripts/build_pages_site.py</code> on every merge to <code>main</code>. It is a read-only projection:
+  it grants no authority and certifies no theology. Raw data: <a href="logos-claims.json">logos-claims.json</a>.</p>
+  <p>Author: Lowell T. Wong. Content licensed CC BY 4.0.</p>
+</footer>
+</main>
+
+<script id="logos-data" type="application/json">/*__LOGOS_SITE_DATA__*/</script>
+<script>
+(function () {
+  var data = JSON.parse(document.getElementById('logos-data').textContent);
+  var LAYERS = ['Source evidence', 'Scripture text', 'Biblical theme', 'Concept and doctrine', 'AI governance application'];
+  document.getElementById('repo-link').href = data.repo_url;
+  document.getElementById('brief-link').href = data.repo_url + '/blob/main/PORTFOLIO.md';
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = text;
+    return e;
+  }
+
+  function trace(app) {
+    var wanted = {}, frontier = [app], seen = {}, found = [];
+    wanted[app] = true;
+    while (frontier.length) {
+      var target = frontier.pop();
+      data.claims.forEach(function (c) {
+        if (c.object === target && !seen[c.claim_id]) {
+          seen[c.claim_id] = true; found.push(c);
+          if (!wanted[c.subject]) { wanted[c.subject] = true; frontier.push(c.subject); }
+        }
+      });
+    }
+    return { claims: found, nodes: Object.keys(wanted) };
+  }
+
+  var unreviewed = data.claims.filter(function (c) { return c.review_status === 'unreviewed'; }).length;
+  document.getElementById('status-notice').textContent =
+    unreviewed + ' of ' + data.claims.length + ' claims in this reference slice are marked unreviewed. ' +
+    'Statuses below are copied verbatim from the records; the page promotes nothing.';
+
+  function claimCard(c) {
+    var d = el('details', 'claim');
+    var s = el('summary');
+    s.appendChild(document.createTextNode(data.nodes[c.subject].label + ' '));
+    s.appendChild(el('span', 'pred', c.predicate));
+    s.appendChild(document.createTextNode(' ' + data.nodes[c.object].label + ' '));
+    s.appendChild(el('span', 'tag', c.epistemic_status));
+    s.appendChild(el('span', 'tag', 'trust zone: ' + c.trust_zone));
+    s.appendChild(el('span', 'tag' + (c.review_status === 'unreviewed' ? ' warn' : ''), c.review_status));
+    d.appendChild(s);
+    var dl = el('dl');
+    [['Claim', c.claim_id], ['Evidence', (c.evidence_refs || []).join(', ')],
+     ['Source basis', (c.source_basis || []).join(', ')], ['Lineage', (c.lineage || []).join(', ')],
+     ['AI usage', c.ai_usage_posture], ['Reviewer', c.reviewer || 'none yet'], ['Notes', c.notes || '']]
+      .forEach(function (row) { dl.appendChild(el('dt', '', row[0])); dl.appendChild(el('dd', '', row[1])); });
+    d.appendChild(dl);
+    var a = el('a', '', 'Open the record on GitHub');
+    a.href = data.repo_url + '/blob/main/' + c.path;
+    d.appendChild(a);
+    return d;
+  }
+
+  function show(app) {
+    var out = document.getElementById('trace-out');
+    out.textContent = '';
+    var t = trace(app);
+    LAYERS.forEach(function (title, layer) {
+      var nodes = t.nodes.filter(function (n) { return data.nodes[n].layer === layer; }).sort();
+      if (!nodes.length) return;
+      var box = el('div', 'layer');
+      box.appendChild(el('div', 'layer-title', title));
+      var row = el('div', 'nodes');
+      nodes.forEach(function (n) {
+        var node = el('div', 'node');
+        node.appendChild(el('span', 'tag kind', data.nodes[n].kind_label));
+        node.appendChild(el('b', '', data.nodes[n].label));
+        node.appendChild(el('code', '', n));
+        row.appendChild(node);
+      });
+      box.appendChild(row);
+      t.claims.filter(function (c) { return data.nodes[c.subject].layer === layer; })
+        .sort(function (a, b) { return a.claim_id < b.claim_id ? -1 : 1; })
+        .forEach(function (c) { box.appendChild(claimCard(c)); });
+      out.appendChild(box);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#picker button'), function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.app === app));
+    });
+  }
+
+  var picker = document.getElementById('picker');
+  data.applications.forEach(function (app) {
+    var b = el('button', '', data.nodes[app].label);
+    b.type = 'button'; b.dataset.app = app;
+    b.addEventListener('click', function () { show(app); });
+    picker.appendChild(b);
+  });
+  var richest = data.applications.slice().sort(function (a, b) {
+    return trace(b).claims.length - trace(a).claims.length || (a < b ? -1 : 1);
+  })[0];
+  show(richest);
+})();
+</script>
+</body>
+</html>

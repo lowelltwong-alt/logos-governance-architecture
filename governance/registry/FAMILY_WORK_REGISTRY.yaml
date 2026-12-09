@@ -844,3 +844,35 @@ work_items:
     overlap_resolution_ids: []
     completion_evidence:
       - "Owner decision card answered 2026-12-09 19:09 UTC."
+  - work_id: WORK-GOV-PAGES-LANDING-EXPLORER-T960
+    repo: logos-governance-architecture
+    task_id: T960
+    objective_key: public_pages_landing_page_and_claim_trace_explorer
+    objective: "Give the GitHub Pages site an index page: a public landing page with a read-only explorer that traces each AI governance application back through the governed claim records in data/claims. Generated at deploy time; no claim, doctrine, schema, registry-of-authority or portfolio-seal change."
+    status: active
+    board_column: in_progress
+    claim_mode: additive_write
+    claimed_paths:
+      - scripts/build_pages_site.py
+      - scripts/pages_site_template.html
+      - tests/test_build_pages_site.py
+      - .github/workflows/pages.yml
+      - README.md
+      - .ai/handoffs/T960/handoff.md
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [public_projection, pages_site]
+    roadmap_refs: []
+    branch: claude/t960-pages-landing-explorer
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T18:40:00Z"
+    heartbeat_at: "2026-12-09T18:40:00Z"
+    stale_after_days: 7
+    authority_ceiling: read_only_public_projection_no_authority_grant_no_portfolio_reseal
+    dependencies: []
+    related_work_ids: []
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "Owner asked on 2026-12-09 that the Logos public surfaces be built out; the Pages site had no index page."
