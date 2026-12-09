@@ -743,6 +743,7 @@ work_items:
       - data/claims/
       - data/retrieval/
       - governance/registry/FAMILY_WORK_REGISTRY.yaml
+      - governance/GOVERNANCE_DEPENDENCY_MAP.yaml
     semantic_tags: [theological_anthropology, scripture_grounding, doctrinal_baseline, tradition_overlay, prudential_application]
     roadmap_refs: []
     branch: claude/project-thread-pg9sll
@@ -751,7 +752,7 @@ work_items:
     owner: Lowell Wong
     agent: Claude
     started_at: "2026-12-09T16:55:00Z"
-    heartbeat_at: "2026-12-09T16:55:00Z"
+    heartbeat_at: "2026-12-09T17:20:00Z"
     stale_after_days: 7
     authority_ceiling: proposed_unreviewed_scripture_citations_and_labels_only_no_theological_authority_or_promotion
     dependencies: []
@@ -760,3 +761,4 @@ work_items:
     completion_evidence:
       - "Owner request in the Logos Scripture Graph project thread on 2026-12-09 to carry the theological anthropology work forward faithfully to the Bible, after the review write-up of the same date."
       - "Owner decisions 2026-12-09 on decision cards: layered baseline (Scripture, Nicene core, labeled tradition overlays, one default tradition); image of God as a status God gives every human, lived in relationship and royal calling, fulfilled in Christ; two linked roots (Genesis grounds dignity for every human, Christ shows what humans are for and renews the image)."
+      - "Owner decision card 2026-12-09T17:12Z: no default tradition overlay; assessments rest on Scripture and the Nicene core only, with every tradition shown side by side."
