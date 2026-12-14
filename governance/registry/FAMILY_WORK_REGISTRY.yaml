@@ -844,3 +844,31 @@ work_items:
     overlap_resolution_ids: []
     completion_evidence:
       - "Owner decision card answered 2026-12-09 19:09 UTC."
+  - work_id: WORK-GOV-T960-ESV-NOTICE-001
+    repo: logos-governance-architecture
+    task_id: T960
+    objective_key: esv_sample_rights_notice
+    objective: "Owner decision 2026-12-09 ('Keep it, add Crossway notice'): add Crossway's required copyright notice and a rights block to the single ESV Genesis 1:1 translation witness. Rights metadata only; verse text unchanged. Companion to scripture-graph T960 (Bible source library)."
+    status: active
+    board_column: in_progress
+    claim_mode: additive_write
+    claimed_paths:
+      - data/graph/translations/esv/translation.esv.gen.1.1.json
+      - .ai/handoffs/T960/handoff.md
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [source_rights]
+    roadmap_refs: []
+    branch: claude/project-thread-axweye
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-09T20:10:00Z"
+    heartbeat_at: "2026-12-09T20:10:00Z"
+    stale_after_days: 7
+    authority_ceiling: rights_metadata_only
+    dependencies: []
+    related_work_ids: []
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "Owner decision card answered 2026-12-09 19:14:49 UTC."
