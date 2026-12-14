@@ -877,8 +877,8 @@ work_items:
     task_id: T966
     objective_key: public_pages_landing_page_and_claim_trace_explorer
     objective: "Give the GitHub Pages site an index page: a public landing page with a read-only explorer that traces each AI governance application back through the governed claim records in data/claims. Generated at deploy time; no claim, doctrine, schema, registry-of-authority or portfolio-seal change."
-    status: active
-    board_column: in_progress
+    status: merged
+    board_column: done
     claim_mode: additive_write
     claimed_paths:
       - scripts/build_pages_site.py
@@ -892,7 +892,7 @@ work_items:
     roadmap_refs: []
     branch: claude/t960-pages-landing-explorer
     issue_url: null
-    pr_url: null
+    pr_url: https://github.com/lowelltwong-alt/logos-governance-architecture/pull/134
     owner: Lowell Wong
     agent: Claude
     started_at: "2026-12-09T18:40:00Z"
@@ -904,3 +904,32 @@ work_items:
     overlap_resolution_ids: []
     completion_evidence:
       - "Owner asked on 2026-12-09 that the Logos public surfaces be built out; the Pages site had no index page."
+      - "PR #134 merged 2026-12-14 at the owner's request."
+  - work_id: WORK-GOV-PAGES-DEPLOY-RETRY-T967
+    repo: logos-governance-architecture
+    task_id: T967
+    objective_key: pages_deploy_artifact_lookup_retry
+    objective: "Make the GitHub Pages deploy job succeed again: it fails on main with 'No artifacts named github-pages were found' right after a successful upload. Update the Pages actions and retry the deploy step. Workflow only; no content, claim, registry-of-authority or portfolio change."
+    status: active
+    board_column: in_progress
+    claim_mode: additive_write
+    claimed_paths:
+      - .github/workflows/pages.yml
+      - .ai/handoffs/T967/handoff.md
+      - governance/registry/FAMILY_WORK_REGISTRY.yaml
+    semantic_tags: [ci_workflow, pages_site]
+    roadmap_refs: []
+    branch: claude/t967-pages-deploy-retry
+    issue_url: null
+    pr_url: null
+    owner: Lowell Wong
+    agent: Claude
+    started_at: "2026-12-14T15:05:00Z"
+    heartbeat_at: "2026-12-14T15:05:00Z"
+    stale_after_days: 7
+    authority_ceiling: workflow_only_no_content_or_authority_change
+    dependencies: []
+    related_work_ids: [WORK-GOV-PAGES-LANDING-EXPLORER-T966]
+    overlap_resolution_ids: []
+    completion_evidence:
+      - "Deploy check failed on main at 6fe741b and dd4691f; last success dda2394 on 2026-12-09."
