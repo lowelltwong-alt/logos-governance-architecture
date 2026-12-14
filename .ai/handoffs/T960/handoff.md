@@ -16,5 +16,5 @@
 
 ## Next
 
-- Do not add further ESV text anywhere in the family. Use BSB or WEB (stored in
-  scripture-graph `data/raw/library/` and `data/raw/bible/eng-web/`) for open renderings.
+- Do not add further ESV text anywhere in the family. Use BSB or WEB (both stored in the
+  logos-scripture-graph repository's raw source library) for open renderings.
