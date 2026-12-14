@@ -1,6 +1,6 @@
-# Task Handoff: T960
+# Task Handoff: T966
 
-- task_id: T960 (public landing page and claim-trace explorer for the Pages site)
+- task_id: T966 (public landing page and claim-trace explorer for the Pages site)
 - agent: claude (claude-fable-5-2)
 - status: complete_pending_merge
 - updated_at: 2026-12-09
@@ -27,3 +27,8 @@
 
 When claim records gain new node kinds, add the kind to `KIND_LAYERS` in the builder;
 an unknown kind fails the build on purpose. Set the claim to `complete` after merge.
+
+## Task ID note
+
+This work was first numbered T960. Another task (the ESV rights notice) merged under T960
+first, so this one was renumbered T966 on 2026-12-14. The branch name keeps the old number.

@@ -4,7 +4,7 @@
 object_type: pages_site_builder
 trust_zone: proposed
 lifecycle_status: active
-provenance_note: Created 2026-12-09 by Claude under task T960 at the owner's request.
+provenance_note: Created 2026-12-09 by Claude under task T966 at the owner's request.
 reason_for_inclusion: The Pages site had no index page. This builder renders one
   from data/claims so the public demo can never drift from the governed records.
 
